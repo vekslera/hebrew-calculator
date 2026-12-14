@@ -28,23 +28,23 @@ Inputs the spec implies and a person is likely to meet, each pinned by a test:
 ### 1. Arithmetic and number format
 - Files: `src/domain/{decimal,arithmetic,formatNumber}.ts` and tests.
 - Produces: `calculate(operator: Operator, left: string, right: string): CalculationResult`, `formatNumber(value: string): string`. Numbers are decimal strings, so no binary rounding enters.
-- [ ] Failing tests → run → code → run → commit
+- [x] Failing tests → run → code → run → commit
 
 ### 2. Expression evaluator
 - Files: `src/domain/{tokens,evaluate}.ts` and test.
 - Produces: `evaluate(tokens: readonly Token[]): CalculationResult`, for complete expressions; missing closing parentheses are allowed.
-- [ ] Failing tests → run → code → run → commit
+- [x] Failing tests → run → code → run → commit
 
 ### 3. Expression editor and calculator state
 - Files: `src/domain/{editExpression,calculator}.ts` and tests.
 - Produces: `initialState`, `calculatorReducer(state, action): CalculatorState`; actions `digit`, `decimal`, `operator`, `open`, `close`, `equals`, `clear`, `backspace`.
-- [ ] Failing tests → run → code → run → commit
+- [x] Failing tests → run → code → run → commit
 
 ### 4. Interface
 - Files: `src/strings/he.ts`, `src/ui/*`, `src/main.tsx`, `index.html`, and tests through the real `App`.
-- [ ] Failing tests → run → code → run → commit
+- [x] Failing tests → run → code → run → commit
 
 ### 5. Verification and delivery
-- [ ] Lint, type check, coverage, build
-- [ ] A check in a real browser, desktop and 360px
-- [ ] README, decisions, transcript, public repository, ZIP
+- [x] Lint, type check, coverage, build
+- [x] A check in a real browser, desktop and 360px
+- [x] README, decisions, transcript, public repository, ZIP
