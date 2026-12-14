@@ -10,10 +10,11 @@ const MAX_OUTPUT_LINES = 60;
 const HEADER = `TRANSCRIPT: Hebrew calculator, built with Claude Code (model: Claude Opus 5.5)
 
 Generated from the session log by scripts/build-transcript.ts; not edited by hand.
-- The conversation is kept in its original language, Hebrew, exactly as it was written.
+- The conversation is kept in its original languages, Hebrew and some English, exactly as it was written.
 - Included: every prompt, every reply of the model, every tool call, and the tool outputs.
 - Tool outputs are cut after ${MAX_OUTPUT_LINES} lines; each cut is marked.
-- Left out: Claude Code's own system instructions and the text of the skills it loaded.
+- Left out: Claude Code's own system instructions, its automatic summary of the conversation,
+  and the text of the skills it loaded.
 - The session was opened in the folder of another, private project: its name is replaced by
   a placeholder in square brackets, and its instructions are left out.
 - Other private details of the developer's computer are replaced by placeholders too.
