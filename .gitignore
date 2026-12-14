@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+release/
+*.log
+# The candidate questionnaire holds personal details: it goes in the ZIP, never in the public repo.
+/submission/
