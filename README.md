@@ -59,7 +59,7 @@ src/
     formatNumber.ts     a number as display text
   ui/        The interface: display, keypad, keyboard.
   strings/   All the Hebrew text.
-scripts/     Builds TRANSCRIPT.txt from the AI tool's session log.
+scripts/     Builds TRANSCRIPT.txt from the AI tool's session log (needs Node.js 22.18 or later).
 docs/        Design, plan and decisions.
 ```
 
@@ -92,7 +92,9 @@ The tests were written before the code they test, and cover 100% of `src/` excep
 | --- | --- |
 | Alex: parentheses are missing | The calculator was redesigned around whole expressions, and the order of operations changed with it |
 | Alex: keep separate `dev` and `main` branches | Development moved to `dev`; `main` receives only tested releases |
-| Alex: which language, and browser or Windows application? | Work stopped until he chose the browser |
+| Alex: which language, and browser or Windows application? | Work stopped until Alex chose the browser |
 | Browser check: a long expression was cut mid-line | The display's height was fixed, which the automated tests could not have caught |
+| Alex: Gmail refuses the ZIP | The last `.js` files, which Gmail blocks, became typed TypeScript |
+| Alex: `×` instead of `+` in the logo | Changed |
 
 The reasons behind each choice, and who made it, are in [docs/DECISIONS.md](docs/DECISIONS.md).

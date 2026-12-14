@@ -16,3 +16,5 @@ Who decided each point, and why. "Alex" is the developer who directed the work; 
 | D10 | Languages | Code and documents in English, interface in Hebrew, transcript in its original Hebrew | Alex; the transcript: Claude, told to Alex | A translated transcript would not be a faithful one |
 | D11 | Questionnaire | In the ZIP only, never in the public repository | Claude, told to Alex | It holds personal details |
 | D12 | Hosting and data | None: no cloud, server or database | Alex | Not needed for the task |
+| D13 | Language of the tools' files | TypeScript too: the linter's configuration and the transcript generator were JavaScript until 1.0.1 | Claude, after Alex reported the problem | Gmail refuses a ZIP that holds `.js` files, so the first ZIP could not be mailed; now their types are checked as well |
+| D14 | Logo | `×` instead of `+` | Alex | Alex's preference |

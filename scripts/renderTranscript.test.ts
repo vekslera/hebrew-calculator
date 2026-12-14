@@ -1,11 +1,16 @@
 import { describe, expect, it } from 'vitest';
-import { renderTranscript } from './renderTranscript.js';
+import { renderTranscript } from './renderTranscript.ts';
+import type { Block, Content, LogEntry } from './sessionLog.ts';
 
 const timestamp = '2026-12-14T14:08:09.123Z';
-const human = { type: 'user', timestamp, origin: { kind: 'human' }, message: { content: 'Build a calculator' } };
-const assistant = (block) => ({ type: 'assistant', timestamp, message: { content: [block] } });
-const toolResult = (content) => ({ type: 'user', timestamp, message: { content: [{ type: 'tool_result', content }] } });
-const render = (...entries) => renderTranscript(entries, { redactions: [], maxOutputLines: 3 });
+const human: LogEntry = { type: 'user', timestamp, origin: { kind: 'human' }, message: { content: 'Build a calculator' } };
+const assistant = (block: Block): LogEntry => ({ type: 'assistant', timestamp, message: { content: [block] } });
+const toolResult = (content: Content): LogEntry => ({
+  type: 'user',
+  timestamp,
+  message: { content: [{ type: 'tool_result', content }] },
+});
+const render = (...entries: LogEntry[]) => renderTranscript(entries, { redactions: [], maxOutputLines: 3 });
 
 describe('renderTranscript', () => {
   it('shows the prompts and the replies, in order', () => {
@@ -40,7 +45,8 @@ describe('renderTranscript', () => {
 
   it('leaves out instructions, notices and internal entries', () => {
     const notice = { type: 'queued_command', origin: { kind: 'task-notification' }, prompt: 'done', timestamp };
-    const entries = [
+    const entries: LogEntry[] = [
+      { type: 'user', timestamp, message: { content: 'a notice written by the tool itself' } },
       { type: 'user', isMeta: true, timestamp, message: { content: [{ type: 'text', text: 'skill text' }] } },
       { type: 'attachment', attachment: notice },
       { type: 'attachment', attachment: { type: 'instructions' } },
@@ -51,7 +57,7 @@ describe('renderTranscript', () => {
   });
 
   it('applies the redactions everywhere', () => {
-    const options = { redactions: [['calculator', '[x]']], maxOutputLines: 3 };
-    expect(renderTranscript([human, toolResult('calculator')], options)).not.toContain('calculator');
+    const redactions: [string, string][] = [['calculator', '[x]']];
+    expect(renderTranscript([human, toolResult('calculator')], { redactions, maxOutputLines: 3 })).not.toContain('calculator');
   });
 });
