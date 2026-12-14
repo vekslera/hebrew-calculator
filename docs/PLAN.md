@@ -1,7 +1,7 @@
 # Hebrew Calculator Implementation Plan
 
-**Goal:** a tested, Hebrew, four-operation calculator that runs locally.
-**Architecture:** a pure domain (arithmetic, then a reducer) under a thin React interface.
+**Goal:** a tested, Hebrew, four-operation calculator with parentheses that runs locally.
+**Architecture:** a pure domain (arithmetic, an expression evaluator, an expression editor, then a reducer) under a thin React interface.
 **Tech stack:** TypeScript, React, Vite, Vitest, Testing Library, decimal.js, ESLint.
 **Spec:** `docs/DESIGN.md`.
 **Execution:** in one session, test first: each test is run and seen to fail before its code is written.
@@ -21,6 +21,7 @@ Inputs the spec implies and a person is likely to meet, each pinned by a test:
 3. `1 ÷ 3 × 3` gives `1`.
 4. Ctrl/Cmd shortcuts (copy, reload) are left to the browser.
 5. Typing right after an error starts a clean calculation.
+6. Parentheses left open, held down, or nested are handled without a crash.
 
 ## Tasks
 
@@ -29,16 +30,21 @@ Inputs the spec implies and a person is likely to meet, each pinned by a test:
 - Produces: `calculate(operator: Operator, left: string, right: string): CalculationResult`, `formatNumber(value: string): string`. Numbers are decimal strings, so no binary rounding enters.
 - [ ] Failing tests → run → code → run → commit
 
-### 2. Calculator state
-- File: `src/domain/calculator.ts` and test.
-- Produces: `initialState`, `calculatorReducer(state, action): CalculatorState`; actions `digit`, `decimal`, `operator`, `equals`, `clear`, `backspace`.
+### 2. Expression evaluator
+- Files: `src/domain/{tokens,evaluate}.ts` and test.
+- Produces: `evaluate(tokens: readonly Token[]): CalculationResult`, for complete expressions; missing closing parentheses are allowed.
 - [ ] Failing tests → run → code → run → commit
 
-### 3. Interface
+### 3. Expression editor and calculator state
+- Files: `src/domain/{editExpression,calculator}.ts` and tests.
+- Produces: `initialState`, `calculatorReducer(state, action): CalculatorState`; actions `digit`, `decimal`, `operator`, `open`, `close`, `equals`, `clear`, `backspace`.
+- [ ] Failing tests → run → code → run → commit
+
+### 4. Interface
 - Files: `src/strings/he.ts`, `src/ui/*`, `src/main.tsx`, `index.html`, and tests through the real `App`.
 - [ ] Failing tests → run → code → run → commit
 
-### 4. Verification and delivery
+### 5. Verification and delivery
 - [ ] Lint, type check, coverage, build
 - [ ] A check in a real browser, desktop and 360px
 - [ ] README, decisions, transcript, public repository, ZIP

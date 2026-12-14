@@ -2,20 +2,22 @@
 
 Date: 2026-12-14. Approved by Alex Veksler in the conversation (see `TRANSCRIPT.txt`).
 
+**Revised the same day, before any code:** Alex asked for parentheses. The calculator now takes a whole expression instead of calculating after each key, and follows the usual order of operations (`docs/DECISIONS.md`, D2 and D3). The first version is in the git history.
+
 ## Intent
 
 The exam task: a calculator with the four basic arithmetic operations and a suitable set of tests, built entirely with AI tools, with the whole process documented.
 
 ## Goals
 
-- Add, subtract, multiply and divide, correctly, including decimals (`0.1 + 0.2 = 0.3`).
+- Add, subtract, multiply and divide, with parentheses, correctly, including decimals (`0.1 + 0.2 = 0.3`).
 - A Hebrew, right-to-left interface, usable by mouse, touch, keyboard and screen reader.
 - Code in which the calculation, the state and the interface can each change alone.
 - Tests written before the code they test.
 
 ## Non-goals
 
-No cloud hosting, no server, no database, no scientific functions, no memory keys, no history, no operator precedence.
+No cloud hosting, no server, no database, no scientific functions, no memory keys, no history.
 
 ## Approaches considered
 
@@ -27,14 +29,18 @@ No cloud hosting, no server, no database, no scientific functions, no memory key
 
 ## Behavior
 
-- **Order of calculation:** as pressed, like a pocket calculator: `2 + 3 × 4 = 20`.
-- **Keys:** digits, decimal point, `+ − × ÷`, `=`, `C` (clear), `⌫` (delete the last character).
-- **Entry:** at most 12 digits; one decimal point; no leading zeros.
+- **The expression is calculated on `=`,** by the usual order: parentheses, then `×` and `÷`, then `+` and `−`, each level from left to right. `2 + 3 × 4 = 14`; `(2 + 3) × 4 = 20`.
+- **Keys:** digits, decimal point, `+ − × ÷`, `(`, `)`, `=`, `C` (clear), `⌫` (delete the last character).
+- **Only valid expressions can be typed.** A key that cannot come next is ignored, for example `)` with nothing open, or `×` at the start.
+- **Numbers:** at most 12 digits; one decimal point; no leading zeros.
 - **Operator after operator** replaces the first one.
-- **`=` without a second number** does nothing.
-- **After a result,** a digit starts a new calculation, and an operator continues from the result.
-- **Division by zero** shows a Hebrew message. So does a result too large to show (10^100 and above). A digit, the point, `C` or `⌫` then starts again.
-- **Display:** up to 12 significant digits; very large and very small numbers in scientific notation.
+- **Negative numbers:** `−` at the start or after `(` is a minus sign: `5 × (−3) = −15`.
+- **A multiplication sign is added, and shown,** when it is implied: `2(3 + 4)` becomes `2 × (3 + 4)`.
+- **`=` closes the parentheses left open.** It does nothing while the expression is incomplete, for example `2 +`.
+- **After a result,** a digit, the point or `(` starts a new expression; an operator continues from the result.
+- **Division by zero** shows a Hebrew message. So does a result too large to show (10^100 and above). The next valid key starts again.
+- **Display:** results have up to 12 significant digits; very large and very small numbers use scientific notation.
+- **Length:** an expression has at most 100 parts (numbers, operators, parentheses).
 
 ## Structure
 
@@ -42,8 +48,11 @@ No cloud hosting, no server, no database, no scientific functions, no memory key
 | --- | --- | --- |
 | `src/domain/decimal.ts` | The configured decimal number type | `decimal.js` |
 | `src/domain/arithmetic.ts` | One operation on two numbers | `decimal.ts` |
-| `src/domain/calculator.ts` | The state after each key | `arithmetic.ts` |
 | `src/domain/formatNumber.ts` | A number as display text | `decimal.ts` |
+| `src/domain/tokens.ts` | What an expression is made of | nothing |
+| `src/domain/evaluate.ts` | An expression's value | `arithmetic.ts`, `tokens.ts` |
+| `src/domain/editExpression.ts` | The expression after a key, and what may follow what | `tokens.ts` |
+| `src/domain/calculator.ts` | The state after each key: editing, result, error | the above |
 | `src/strings/he.ts` | The Hebrew text | nothing |
 | `src/ui/presentation.ts` | The state as text to show | domain, strings |
 | `src/ui/keypadLayout.ts` | Which keys exist and what each does | domain types, strings |
