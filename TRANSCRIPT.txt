@@ -1,0 +1,3107 @@
+TRANSCRIPT: Hebrew calculator, built with Claude Code (model: Claude Opus 5.5)
+
+Generated from the session log by scripts/build-transcript.js; not edited by hand.
+- The conversation is kept in its original language, Hebrew, exactly as it was written.
+- Included: every prompt, every reply of the model, every tool call, and the tool outputs.
+- Tool outputs are cut after 60 lines; each cut is marked.
+- Left out: Claude Code's own system instructions and the text of the skills it loaded.
+- The session was opened in the folder of another, private project: its name is replaced by
+  a placeholder in square brackets, and its instructions are left out.
+- The log ends when this file was generated, so the last delivery steps come after it.
+
+=== USER · 14:08:09 UTC ===
+עיין בבקשה בעמוד האינטרנט:
+https://ai-course-premium-exam.vercel.app/
+קרא את הוראות המבדק.
+טען את הסקילים:
+Superpowers
+Solid principles
+בצע את המשימה במדויק. שים לב שאין צורך באחסון האפליקציה בענן, גם לא במסד נתונים.
+חשוב שתקפיד על תיעוד מוייק של כל מה שבוצע.
+הקוד יישמר בגיט ויועלה לגיטהאב, כריפו ציבורי.
+כל האפליקציה והתיעוד ייכתבו באנגלית, למעט ממשק המשתמש שיופיע בעברית.
+האם ההוראות ברורות לך?
+
+=== CLAUDE · 14:08:11 UTC ===
+אקרא את הוראות המבדק ואטען את הסקילים.
+
+--- tool call: mcp__ccd_turn__update_plan ---
+intro:
+אני קורא את הוראות המבדק וטוען את הסקילים לפני שמתחילים לבנות.
+scope:
+first_task
+items:
+[
+  {
+    "content": "קריאת הוראות המבדק וטעינת הסקילים",
+    "status": "in_progress"
+  },
+  {
+    "content": "סיכום ההבנה ובירור נקודות פתוחות",
+    "status": "pending"
+  }
+]
+
+--- tool output ---
+Plan shown (2 steps).
+
+--- tool call: mcp__Claude_Browser__navigate ---
+url:
+https://ai-course-premium-exam.vercel.app/
+
+--- tool call: Skill ---
+skill:
+superpowers:brainstorming
+
+--- tool call: Skill ---
+skill:
+solid-principles:solid-principles
+
+--- tool output ---
+{
+  "serverId": "preview-local_19a5f8b2-db4a-41ad-9cea-7587cf6279b0",
+  "tabId": "seed",
+  "paneGeneration": "e9c68d13",
+  "reused": false,
+  "type": "browser",
+  "navOk": true
+}
+Browser pane opened. This call started no server, so there is nothing for preview_stop to stop. Use tabId "seed" with read_page / computer / navigate. The Browser pane is closed, minimized, behind another tab or covered just now, so the user may not see this page (if the user should look, show_pane brings it forward).
+
+On screen now:
+banner [ref_1]
+ image "מטה הבינה המלאכותית" [ref_2]
+ image "שירות התעסוקה" [ref_3]
+ generic "מאיצים להייטק · כניסה לקורס AI" [ref_4]
+ heading "מבדק מקצועי" [ref_5]
+ generic "תוכנית פרימיום למפתחי תוכנה מנוסים*" [ref_6]
+ generic "בהובלת שירות התעסוקה" [ref_7]
+ generic "בשיתוף מטה הבינה המלאכותית" [ref_8]
+ generic "ההכשרה מופעלת על ידי" [ref_9]
+ image "HackerU" [ref_10]
+ generic "ובהובלת מומחי" [ref_11]
+ link [ref_12] href="https://codewizard.co.il"
+  image "CodeWizard" [ref_13]
+ generic "*למפתחי תוכנה בעלי 3 שנות ניסיון ומעלה" [ref_14]
+main [ref_15]
+ region [ref_16]
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מבדק מקצועי לכניסה לקורס AI · מאיצים להייטק" ("https://ai-course-premium-exam.vercel.app/")
+
+--- tool output ---
+Launching skill: superpowers:brainstorming
+
+--- tool output ---
+Launching skill: solid-principles:solid-principles
+
+--- tool call: mcp__Claude_Browser__browser_batch ---
+actions:
+[
+  {
+    "name": "get_page_text",
+    "input": {}
+  },
+  {
+    "name": "read_page",
+    "input": {
+      "filter": "all"
+    }
+  },
+  {
+    "name": "javascript_tool",
+    "input": {
+      "action": "javascript_exec",
+      "text": "JSON.stringify({len:document.body.innerText.length, full:document.body.innerText, links:[...document.querySelectorAll('a,button,input,textarea,iframe')].map(e=>[e.tagName,e.textContent.trim(),e.href||e.src||e.type])})"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "screenshot"
+    }
+  }
+]
+
+--- tool output ---
+[get_page_text] Title: מבדק מקצועי לכניסה לקורס AI · מאיצים להייטק
+URL: https://ai-course-premium-exam.vercel.app/
+Source element: <main>
+---
+שאלון מועמד
+
+כמה שאלות קצרות כדי שנכיר אתכם לפני הכניסה לקורס
+
+חשוב: את השאלון יש לשלוח יחד עם המבדק
+מלאו את השאלון, לחצו על "שמירה כ-PDF" וצרפו את הקובץ למייל שבו אתם שולחים את קובץ ה-ZIP של המבדק.
+שם מלא
+שנות ניסיון מקצועי
+קישור לפרופיל LinkedIn
+קישור לפרופיל GitHub
+עד כמה אני מעריך/ה שאני יודע/ת AI?
+1 – מתחיל/ה
+10 – מומחה/ית
+5
+ניסיון עם הכלים
+סמנו את כל הכלים שבהם השתמשתם
+Claude
+GitHub Copilot
+Cursor
+OpenCode
+Codex (OpenAI)
+היכרות עם מושגי AI מתקדמים
+עד כמה אתם מכירים ועובדים עם המושגים הבאים?
+Skills (יכולות / הוראות מותאמות לסוכן)
+לא מכיר/ה
+שמעתי על זה
+ניסיתי
+משתמש/ת בפועל
+מיישם/ת ומלמד/ת אחרים
+Agents (סוכני AI / Subagents)
+לא מכיר/ה
+שמעתי על זה
+ניסיתי
+משתמש/ת בפועל
+מיישם/ת ומלמד/ת אחרים
+MCP (Model Context Protocol)
+לא מכיר/ה
+שמעתי על זה
+ניסיתי
+משתמש/ת בפועל
+מיישם/ת ומלמד/ת אחרים
+Agentic Workflow (תהליכי עבודה אוטונומיים רב-שלביים)
+לא מכיר/ה
+שמעתי על זה
+ניסיתי
+משתמש/ת בפועל
+מיישם/ת ומלמד/ת אחרים
+הערות ו/או כל דבר נוסף שתרצו לציין
+שמירה כ-PDF
+מטרת המבדק
+
+הקורס הוא קורס פרימיום שמטרתו לשדרג מפתחים מנוסים – ולכן המבדק עצמו בודק יכולות וידע ב-AI
+
+ידע וניסיון בפיתוח
+
+האם יש ידע וניסיון קיימים בפיתוח קוד – מעבר לבדיקת קורות החיים והלינקדאין, ובהתאם לדרישת הסף של 3 שנות ותק.
+[... 287 more lines omitted]
+
+=== CLAUDE · 14:08:41 UTC ===
+כן, ההוראות ברורות. קראתי את כל העמוד וטענתי את Superpowers ו-SOLID. עוד לא בניתי כלום.
+
+**מה נדרש:** אפליקציית מחשבון עם ארבע פעולות החשבון וסט בדיקות, שנבנית בעזרת AI. מגישים ZIP אחד, עד 5MB, עם הקוד, README, תמליל מלא בקובץ טקסט אחד ושאלון המועמד כ-PDF.
+
+**נקודות שכדאי לדעת מראש:**
+- **שפת התמליל:** התמליל נבדק על אמינות, ולכן השיחה תופיע בו כלשונה, בעברית. כל השאר באנגלית, חוץ מממשק המשתמש.
+- **פרטיות:** השיחה נפתחה בתוך פרויקט "[פרויקט פרטי]", והריפו ציבורי. אשמיט מהתמליל את הגדרות המערכת, הזיכרון ופרטי הפרויקט, ואציין בו שהושמטו. ה-commits ייחתמו בכתובת noreply של GitHub.
+- **החלק שלך:** מילוי השאלון ושליחת המייל ל-aiem@hackeru.co.il. ה-PDF ייכנס ל-ZIP אבל לא לריפו, כי יש בו פרטים אישיים.
+
+**הגישות ששקלתי:**
+1. **React, TypeScript ו-Vite (המלצתי):** הפרדה נקייה בין הלוגיקה לממשק ובדיקות טובות לשניהם. דורש `npm install`.
+2. **קובץ HTML יחיד:** נפתח בלחיצה כפולה, אבל מדגים פחות הנדסה ובדיקות.
+3. **שורת פקודה ב-Python:** הכי פשוט, אבל הממשק בעברית פחות נוח.
+
+**מה אבנה:**
+- **מיקום:** תיקייה נפרדת, `C:\Users\USER\Documents\dev\hebrew-calculator`, וריפו ציבורי באותו שם. הכול רץ מקומית, בלי ענן ובלי מסד נתונים.
+- **המסך:** תצוגה, ספרות, נקודה עשרונית, ארבע פעולות, `=`, ניקוי ומחיקת תו, עם תמיכה במקלדת.
+- **החישוב:** לפי סדר ההקשה, כמו במחשבון כיס: `2 + 3 × 4 = 20`. בנוסף, `0.1 + 0.2 = 0.3`, וחלוקה באפס מציגה הודעה בעברית.
+- **המבנה:** מנוע חישוב, ניהול מצב וממשק, כל אחד באחריות נפרדת.
+- **הבדיקות:** נכתבות לפני הקוד, למנוע ולממשק, ובסוף גם בדיקה בדפדפן אמיתי.
+- **התיעוד:** README, מסמך עיצוב, תוכנית עבודה, יומן החלטות ותמליל.
+
+האם לבנות לפי העיצוב הזה, כולל פתיחת הריפו הציבורי `hebrew-calculator` בחשבון ה-GitHub שלך?
+
+=== USER · 14:09:51 UTC ===
+כן, לבנות
+
+--- tool call: mcp__ccd_turn__update_plan ---
+intro:
+אני בונה את המחשבון בתיקייה נפרדת, בדיקות לפני קוד, ומעלה אותו לריפו ציבורי.
+scope:
+continuation
+items:
+[
+  {
+    "content": "בדיקת הסביבה וכתיבת עיצוב ותוכנית",
+    "status": "in_progress"
+  },
+  {
+    "content": "מנוע החישוב, בדיקות תחילה",
+    "status": "pending"
+  },
+  {
+    "content": "ניהול המצב, בדיקות תחילה",
+    "status": "pending"
+  },
+  {
+    "content": "ממשק בעברית ומקלדת, בדיקות תחילה",
+    "status": "pending"
+  },
+  {
+    "content": "אימות מלא ובדיקה בדפדפן",
+    "status": "pending"
+  },
+  {
+    "content": "README, יומן החלטות ותמליל",
+    "status": "pending"
+  },
+  {
+    "content": "העלאה ל-GitHub ואריזת ZIP",
+    "status": "pending"
+  }
+]
+
+--- tool output ---
+Plan shown (7 steps).
+
+--- tool call: Skill ---
+skill:
+superpowers:writing-plans
+
+--- tool output ---
+Launching skill: superpowers:writing-plans
+
+--- tool call: Skill ---
+skill:
+superpowers:test-driven-development
+
+--- tool output ---
+Launching skill: superpowers:test-driven-development
+
+--- tool call: Bash ---
+command:
+node -v; npm -v; gh auth status 2>&1 | sed -E 's/(Token: ).*/\1[hidden]/'; gh api user --jq '"\(.login) \(.id)"'; ls -d /c/Users/USER/Documents/dev/hebrew-calculator 2>&1; gh repo view hebrew-calculator 2>&1 | head -3; ls -la ~/.claude/projects/[private-project-log-folder]/*.jsonl | tail -3
+description:
+Check tool versions, GitHub sign-in and that the folder and repo names are free
+
+--- tool output ---
+v22.18.0
+10.9.3
+github.com
+  ✓ Logged in to github.com account vekslera (keyring)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: [hidden]
+  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'
+vekslera 15788329
+ls: cannot access '/c/Users/USER/Documents/dev/hebrew-calculator': No such file or directory
+GraphQL: Could not resolve to a Repository with the name 'vekslera/hebrew-calculator'. (repository)
+-rw-r--r-- 1 USER 197121  9300299 Nov 24 15:58 /c/Users/USER/.claude/projects/[private-project-log-folder]/bfd68117-8478-4b88-a53e-e113c29f0d55.jsonl
+-rw-r--r-- 1 USER 197121   783895 Dec 11 03:16 /c/Users/USER/.claude/projects/[private-project-log-folder]/c2672298-0fd0-408f-a064-8c317931ba71.jsonl
+-rw-r--r-- 1 USER 197121  7839329 Dec  4 12:35 /c/Users/USER/.claude/projects/[private-project-log-folder]/f08eed66-a723-4985-8539-e607030e715a.jsonl
+
+=== CLAUDE · 14:10:36 UTC ===
+מאחר שאישרת לבנות, אכתוב את העיצוב ואת התוכנית ואמשיך ישר לביצוע כאן בסשן, בלי עצירה נוספת לאישור.
+
+--- tool call: Bash ---
+command:
+mkdir -p /c/Users/USER/Documents/dev/hebrew-calculator && cd /c/Users/USER/Documents/dev/hebrew-calculator && git init -q -b main && git config user.name "Alex Veksler" && git config user.email "15788329+vekslera@users.noreply.github.com"
+mkdir -p docs src/domain src/ui src/strings src/test
+cat > .gitignore <<'E'
+node_modules/
+dist/
+coverage/
+release/
+*.log
+# The candidate questionnaire holds personal details: it goes in the ZIP, never in the public repo.
+/submission/
+E
+cat > .gitattributes <<'E'
+* text=auto eol=lf
+E
+cat > docs/DESIGN.md <<'E'
+# Design: Hebrew calculator
+
+Date: 2026-12-14. Approved by Alex Veksler in the conversation (see `TRANSCRIPT.txt`).
+
+## Intent
+
+The exam task: a calculator with the four basic arithmetic operations and a suitable set of tests, built entirely with AI tools, with the whole process documented.
+
+## Goals
+
+- Add, subtract, multiply and divide, correctly, including decimals (`0.1 + 0.2 = 0.3`).
+- A Hebrew, right-to-left interface, usable by mouse, touch, keyboard and screen reader.
+- Code in which the calculation, the state and the interface can each change alone.
+- Tests written before the code they test.
+
+## Non-goals
+
+No cloud hosting, no server, no database, no scientific functions, no memory keys, no history, no operator precedence.
+
+## Approaches considered
+
+| Approach | For | Against |
+| --- | --- | --- |
+| **React + TypeScript + Vite (chosen)** | Clean separation of logic and view; strong tests for both | Needs `npm install` |
+| A single HTML file | Opens with a double click | Little engineering or testing to show |
+| A Python command line tool | Simplest | Hebrew input and display are awkward in a terminal |
+
+## Behavior
+
+- **Order of calculation:** as pressed, like a pocket calculator: `2 + 3 × 4 = 20`.
+- **Keys:** digits, decimal point, `+ − × ÷`, `=`, `C` (clear), `⌫` (delete the last character).
+- **Entry:** at most 12 digits; one decimal point; no leading zeros.
+- **Operator after operator** replaces the first one.
+- **`=` without a second number** does nothing.
+- **After a result,** a digit starts a new calculation, and an operator continues from the result.
+- **Division by zero** shows a Hebrew message. So does a result too large to show (10^100 and above). A digit, the point, `C` or `⌫` then starts again.
+- **Display:** up to 12 significant digits; very large and very small numbers in scientific notation.
+
+## Structure
+
+| Unit | Its one responsibility | Depends on |
+| --- | --- | --- |
+| `src/domain/decimal.ts` | The configured decimal number type | `decimal.js` |
+| `src/domain/arithmetic.ts` | One operation on two numbers | `decimal.ts` |
+| `src/domain/calculator.ts` | The state after each key | `arithmetic.ts` |
+| `src/domain/formatNumber.ts` | A number as display text | `decimal.ts` |
+| `src/strings/he.ts` | The Hebrew text | nothing |
+| `src/ui/presentation.ts` | The state as text to show | domain, strings |
+| `src/ui/keypadLayout.ts` | Which keys exist and what each does | domain types, strings |
+| `src/ui/keyboardMap.ts` | A keyboard key as an action | domain types |
+| `src/ui/useKeyboard.ts` | Listening to the keyboard | `keyboardMap.ts` |
+| `src/ui/Display.tsx`, `Keypad.tsx` | Rendering only | the above |
+| `src/ui/App.tsx` | Wiring the state to the views | the above |
+
+The domain never imports React, the DOM, or the interface; ESLint enforces it.
+E
+cat > docs/PLAN.md <<'E'
+# Hebrew Calculator Implementation Plan
+
+**Goal:** a tested, Hebrew, four-operation calculator that runs locally.
+**Architecture:** a pure domain (arithmetic, then a reducer) under a thin React interface.
+**Tech stack:** TypeScript, React, Vite, Vitest, Testing Library, decimal.js, ESLint.
+**Spec:** `docs/DESIGN.md`.
+**Execution:** in one session, test first: each test is run and seen to fail before its code is written.
+
+## Global constraints
+
+- Code and documentation in English; interface text in Hebrew, only in `src/strings/he.ts`.
+- No network calls, no server, no database.
+- 100% coverage of `src/`, except the entry file `main.tsx`.
+
+## Review focus
+
+Inputs the spec implies and a person is likely to meet, each pinned by a test:
+
+1. Enter pressed after clicking a digit with the mouse: calculates, and does not press the digit again.
+2. `1000000.1 − 1000000` gives exactly `0.1`.
+3. `1 ÷ 3 × 3` gives `1`.
+4. Ctrl/Cmd shortcuts (copy, reload) are left to the browser.
+5. Typing right after an error starts a clean calculation.
+
+## Tasks
+
+### 1. Arithmetic and number format
+- Files: `src/domain/{decimal,arithmetic,formatNumber}.ts` and tests.
+- Produces: `calculate(operator: Operator, left: string, right: string): CalculationResult`, `formatNumber(value: string): string`. Numbers are decimal strings, so no binary rounding enters.
+- [x] Failing tests → run → code → run → commit
+
+### 2. Calculator state
+- File: `src/domain/calculator.ts` and test.
+- Produces: `initialState`, `calculatorReducer(state, action): CalculatorState`; actions `digit`, `decimal`, `operator`, `equals`, `clear`, `backspace`.
+- [x] Failing tests → run → code → run → commit
+
+### 3. Interface
+- Files: `src/strings/he.ts`, `src/ui/*`, `src/main.tsx`, `index.html`, and tests through the real `App`.
+- [x] Failing tests → run → code → run → commit
+
+### 4. Verification and delivery
+- [x] Lint, type check, coverage, build
+- [x] A check in a real browser, desktop and 360px
+- [x] README, decisions, transcript, public repository, ZIP
+E
+sed -i 's/\[x\]/[ ]/' docs/PLAN.md
+cat > package.json <<'E'
+{
+  "name": "hebrew-calculator",
+  "version": "1.0.0",
+  "description": "A four-operation calculator with a Hebrew interface",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "lint": "eslint . && tsc --noEmit"
+  }
+}
+E
+npm i decimal.js react react-dom 2>&1 | tail -3
+npm i -D typescript vite @vitejs/plugin-react vitest @vitest/coverage-v8 jsdom @testing-library/react @testing-library/user-event @testing-library/jest-dom @types/react @types/react-dom eslint @eslint/js typescript-eslint eslint-plugin-react-hooks 2>&1 | tail -15
+cat package.json | sed -n '/dependencies/,$p'
+ls -la ~/.claude/projects/[private-project-log-folder]/42ba639d*
+description:
+Create the project folder, design and plan documents, and install dependencies
+timeout:
+300000
+
+--- tool output ---
+Command was moved to the background (ID: bqn045acu) so that a message that arrived while it was running can reach you; it was not interrupted. Output is being written to: C:\Users\USER\AppData\Local\Temp\claude\601cd4d5d8fa6966\42ba639d-0923-406c-900d-41744743f54a\tasks\bqn045acu.output. You will be notified when it completes. Until then it has not finished, whatever its output shows, so do not start a step that needs its result. It is running now: do not start a second copy while it runs. To check interim output, use Read on that file path.
+Session cwd remains C:\Users\USER\Documents\dev\[private-project]; directory changes made by the backgrounded command do not apply to subsequent commands.
+
+=== USER (sent while Claude was working) · 14:10:52 UTC ===
+מה שחסר לי כאן הוא אופציה לסוגריים - זה אמור להיות כלול במחשבון פשוט.
+
+--- tool call: Read ---
+file_path:
+C:\Users\USER\AppData\Local\Temp\claude\601cd4d5d8fa6966\42ba639d-0923-406c-900d-41744743f54a\tasks\bqn045acu.output
+
+--- tool output ---
+1	added 4 packages, and audited 5 packages in 16s
+2	
+3	found 0 vulnerabilities
+4	
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator && git add .gitignore .gitattributes docs && git commit -qm "Design and plan: a four-operation calculator with a Hebrew interface
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+python - <<'E'
+import re
+p='docs/DESIGN.md'; s=open(p,encoding='utf-8').read()
+s=s.replace("no history, no operator precedence.","no history.")
+s=s.replace("Date: 2026-12-14. Approved by Alex Veksler in the conversation (see `TRANSCRIPT.txt`).","""Date: 2026-12-14. Approved by Alex Veksler in the conversation (see `TRANSCRIPT.txt`).
+
+**Revised the same day, before any code:** Alex asked for parentheses. The calculator now takes a whole expression instead of calculating after each key, and follows the usual order of operations (`docs/DECISIONS.md`, D2 and D3). The first version is in the git history.""")
+s=s.replace("- Add, subtract, multiply and divide, correctly,","- Add, subtract, multiply and divide, with parentheses, correctly,")
+a=s.index("## Behavior"); b=s.index("The domain never imports")
+s=s[:a]+"""## Behavior
+
+- **The expression is calculated on `=`,** by the usual order: parentheses, then `×` and `÷`, then `+` and `−`, each level from left to right. `2 + 3 × 4 = 14`; `(2 + 3) × 4 = 20`.
+- **Keys:** digits, decimal point, `+ − × ÷`, `(`, `)`, `=`, `C` (clear), `⌫` (delete the last character).
+- **Only valid expressions can be typed.** A key that cannot come next is ignored, for example `)` with nothing open, or `×` at the start.
+- **Numbers:** at most 12 digits; one decimal point; no leading zeros.
+- **Operator after operator** replaces the first one.
+- **Negative numbers:** `−` at the start or after `(` is a minus sign: `5 × (−3) = −15`.
+- **A multiplication sign is added, and shown,** when it is implied: `2(3 + 4)` becomes `2 × (3 + 4)`.
+- **`=` closes the parentheses left open.** It does nothing while the expression is incomplete, for example `2 +`.
+- **After a result,** a digit, the point or `(` starts a new expression; an operator continues from the result.
+- **Division by zero** shows a Hebrew message. So does a result too large to show (10^100 and above). The next valid key starts again.
+- **Display:** results have up to 12 significant digits; very large and very small numbers use scientific notation.
+- **Length:** an expression has at most 100 parts (numbers, operators, parentheses).
+
+## Structure
+
+| Unit | Its one responsibility | Depends on |
+| --- | --- | --- |
+| `src/domain/decimal.ts` | The configured decimal number type | `decimal.js` |
+| `src/domain/arithmetic.ts` | One operation on two numbers | `decimal.ts` |
+| `src/domain/formatNumber.ts` | A number as display text | `decimal.ts` |
+| `src/domain/tokens.ts` | What an expression is made of | nothing |
+| `src/domain/evaluate.ts` | An expression's value | `arithmetic.ts`, `tokens.ts` |
+| `src/domain/editExpression.ts` | The expression after a key, and what may follow what | `tokens.ts` |
+| `src/domain/calculator.ts` | The state after each key: editing, result, error | the above |
+| `src/strings/he.ts` | The Hebrew text | nothing |
+| `src/ui/presentation.ts` | The state as text to show | domain, strings |
+| `src/ui/keypadLayout.ts` | Which keys exist and what each does | domain types, strings |
+| `src/ui/keyboardMap.ts` | A keyboard key as an action | domain types |
+| `src/ui/useKeyboard.ts` | Listening to the keyboard | `keyboardMap.ts` |
+| `src/ui/Display.tsx`, `Keypad.tsx` | Rendering only | the above |
+| `src/ui/App.tsx` | Wiring the state to the views | the above |
+
+"""+s[b:]
+open(p,'w',encoding='utf-8',newline='\n').write(s)
+p='docs/PLAN.md'; s=open(p,encoding='utf-8').read()
+s=s.replace("four-operation calculator that","four-operation calculator with parentheses that").replace("(arithmetic, then a reducer)","(arithmetic, an expression evaluator, an expression editor, then a reducer)")
+s=s.replace("5. Typing right after an error starts a clean calculation.","5. Typing right after an error starts a clean calculation.\n6. Parentheses left open, held down, or nested are handled without a crash.")
+a=s.index("### 2."); b=s.index("### 3.")
+s=s[:a]+"""### 2. Expression evaluator
+- Files: `src/domain/{tokens,evaluate}.ts` and test.
+- Produces: `evaluate(tokens: readonly Token[]): CalculationResult`, for complete expressions; missing closing parentheses are allowed.
+- [ ] Failing tests → run → code → run → commit
+
+### 3. Expression editor and calculator state
+- Files: `src/domain/{editExpression,calculator}.ts` and tests.
+- Produces: `initialState`, `calculatorReducer(state, action): CalculatorState`; actions `digit`, `decimal`, `operator`, `open`, `close`, `equals`, `clear`, `backspace`.
+- [ ] Failing tests → run → code → run → commit
+
+"""+s[b:].replace("### 4.","### 5.").replace("### 3.","### 4.")
+open(p,'w',encoding='utf-8',newline='\n').write(s)
+E
+git add docs && git commit -qm "Design: parentheses and the usual order of operations, at Alex's request
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"; git log --oneline; cat package.json | sed -n '/ependencies/,$p'; ls node_modules | wc -l
+description:
+Commit the first design, then revise design and plan for parentheses
+
+--- tool output ---
+806a626 Design: parentheses and the usual order of operations, at Alex's request
+89fba90 Design and plan: a four-operation calculator with a Hebrew interface
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
+180
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+=== USER (sent while Claude was working) · 14:11:49 UTC ===
+אמנם מדובר במשימה קצרה, אבל אני עדיין ממליץ על תחזוקה מקבילה של ענף DEV לפיתוח ו-MAIN לפרודקשן.
+
+=== CLAUDE · 14:12:14 UTC ===
+מקובל. הפיתוח יהיה על `dev`, ו-`main` יקבל רק גרסה שכל הבדיקות שלה עברו.
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator && git switch -qc dev
+cat > tsconfig.json <<'E'
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": ["vite/client", "vitest/globals", "@testing-library/jest-dom"],
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": ["src", "vite.config.ts"]
+}
+E
+cat > vite.config.ts <<'E'
+import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vitest/config';
+
+export default defineConfig({
+  // Relative paths, so the built page works from any folder.
+  base: './',
+  plugins: [react()],
+  test: {
+    globals: true,
+    environment: 'jsdom',
+    setupFiles: './src/test/setup.ts',
+    coverage: {
+      provider: 'v8',
+      include: ['src/**/*.{ts,tsx}'],
+      exclude: ['src/main.tsx', 'src/test/**', 'src/**/*.test.{ts,tsx}'],
+      thresholds: { lines: 100, branches: 100, functions: 100, statements: 100 },
+    },
+  },
+});
+E
+cat > eslint.config.js <<'E'
+import js from '@eslint/js';
+import reactHooks from 'eslint-plugin-react-hooks';
+import tseslint from 'typescript-eslint';
+
+export default tseslint.config(
+  { ignores: ['dist', 'coverage', 'release'] },
+  js.configs.recommended,
+  ...tseslint.configs.strict,
+  {
+    files: ['src/**/*.{ts,tsx}'],
+    plugins: { 'react-hooks': reactHooks },
+    rules: {
+      'react-hooks/rules-of-hooks': 'error',
+      'react-hooks/exhaustive-deps': 'error',
+    },
+  },
+  {
+    // Dependency inversion: the calculation knows nothing of the interface.
+    files: ['src/domain/**/*.ts'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        { patterns: [{ group: ['react', 'react-dom', '../ui/*', '../strings/*'], message: 'The domain must not depend on the interface.' }] },
+      ],
+      'no-restricted-globals': ['error', 'window', 'document', 'localStorage'],
+    },
+  },
+);
+E
+echo "import '@testing-library/jest-dom/vitest';" > src/test/setup.ts
+cat > src/domain/arithmetic.test.ts <<'E'
+import { calculate } from './arithmetic';
+
+describe('calculate', () => {
+  it.each([
+    ['add', '2', '3', '5'],
+    ['subtract', '2', '3', '-1'],
+    ['multiply', '4', '2.5', '10'],
+    ['divide', '10', '4', '2.5'],
+    ['divide', '0', '5', '0'],
+    ['multiply', '-3', '-2', '6'],
+  ] as const)('%s: %s, %s = %s', (operator, left, right, value) => {
+    expect(calculate(operator, left, right)).toEqual({ ok: true, value });
+  });
+
+  it('adds decimals exactly, without binary rounding', () => {
+    expect(calculate('add', '0.1', '0.2')).toEqual({ ok: true, value: '0.3' });
+  });
+
+  it('keeps the digits that remain after subtracting close numbers', () => {
+    expect(calculate('subtract', '1000000.1', '1000000')).toEqual({ ok: true, value: '0.1' });
+  });
+
+  it.each(['5', '0', '-5'])('refuses to divide %s by zero', (left) => {
+    expect(calculate('divide', left, '0')).toEqual({ ok: false, error: 'divisionByZero' });
+  });
+
+  it('reports a result too large to show', () => {
+    expect(calculate('multiply', '1e60', '1e60')).toEqual({ ok: false, error: 'overflow' });
+  });
+});
+E
+cat > src/domain/formatNumber.test.ts <<'E'
+import { formatNumber } from './formatNumber';
+
+describe('formatNumber', () => {
+  it.each([
+    ['0', '0'],
+    ['-0', '0'],
+    ['2.50', '2.5'],
+    ['-15', '-15'],
+    ['999999999999', '999999999999'],
+    ['0.000001', '0.000001'],
+  ])('shows %s as %s', (value, text) => {
+    expect(formatNumber(value)).toBe(text);
+  });
+
+  it('rounds to 12 significant digits', () => {
+    expect(formatNumber('0.3333333333333333333333333333333333')).toBe('0.333333333333');
+    expect(formatNumber('0.9999999999999999999999999999999999')).toBe('1');
+  });
+
+  it('uses scientific notation for numbers that do not fit', () => {
+    expect(formatNumber('1000000000000')).toBe('1e+12');
+    expect(formatNumber('0.0000001')).toBe('1e-7');
+  });
+});
+E
+npx vitest run 2>&1 | tail -25
+description:
+Open the dev branch, configure the tools, and run the first failing tests
+
+--- tool call: mcp__ccd_turn__update_plan ---
+advance:
+true
+
+--- tool output ---
+ FAIL  src/domain/formatNumber.test.ts [ src/domain/formatNumber.test.ts ]
+Error: Failed to resolve import "./formatNumber" from "src/domain/formatNumber.test.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/USER/Documents/dev/hebrew-calculator/src/domain/formatNumber.test.ts:1:29
+  1  |  import { formatNumber } from "./formatNumber";
+     |                                ^
+  2  |  describe("formatNumber", () => {
+  3  |  	it.each([
+ ❯ TransformPluginContext._formatLog node_modules/vite/dist/node/chunks/node.js:8835:39
+ ❯ TransformPluginContext.error node_modules/vite/dist/node/chunks/node.js:8832:14
+ ❯ resolveId node_modules/vite/dist/node/chunks/node.js:27797:18
+ ❯ node_modules/vite/dist/node/chunks/node.js:27896:23
+ ❯ TransformPluginContext.transform node_modules/vite/dist/node/chunks/node.js:27869:4
+ ❯ EnvironmentPluginContainer.transform node_modules/vite/dist/node/chunks/node.js:8601:14
+ ❯ loadAndTransform node_modules/vite/dist/node/chunks/node.js:19099:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed (2)
+      Tests  no tests
+   Start at  16:12:31
+   Duration  3.06s (environment 88%, setup 10%, worker 1%, transform 1%)
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+--- tool output ---
+Plan updated: step 2 of 7 is in progress. App actions available now: create_pr.
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+cat > src/domain/decimal.ts <<'E'
+import Decimal from 'decimal.js';
+
+/**
+ * The decimal numbers the calculator works with. They hold more digits than the display shows,
+ * so 1 ÷ 3 × 3 rounds back to 1. Beyond 10^100 a number becomes infinite, which is an overflow.
+ */
+export const CalculatorDecimal = Decimal.clone({ precision: 34, maxE: 99, minE: -99 });
+E
+cat > src/domain/arithmetic.ts <<'E'
+import type Decimal from 'decimal.js';
+import { CalculatorDecimal } from './decimal';
+
+export type Operator = 'add' | 'subtract' | 'multiply' | 'divide';
+export type CalculationError = 'divisionByZero' | 'overflow';
+export type CalculationResult =
+  | { readonly ok: true; readonly value: string }
+  | { readonly ok: false; readonly error: CalculationError };
+
+const operations: Record<Operator, (left: Decimal, right: Decimal) => Decimal> = {
+  add: (left, right) => left.plus(right),
+  subtract: (left, right) => left.minus(right),
+  multiply: (left, right) => left.times(right),
+  divide: (left, right) => left.div(right),
+};
+
+/** One operation on two numbers, given and returned as decimal text. */
+export function calculate(operator: Operator, left: string, right: string): CalculationResult {
+  const divisor = new CalculatorDecimal(right);
+  if (operator === 'divide' && divisor.isZero()) return { ok: false, error: 'divisionByZero' };
+
+  const value = operations[operator](new CalculatorDecimal(left), divisor);
+  return value.isFinite() ? { ok: true, value: value.toString() } : { ok: false, error: 'overflow' };
+}
+E
+cat > src/domain/formatNumber.ts <<'E'
+import { CalculatorDecimal } from './decimal';
+
+const SIGNIFICANT_DIGITS = 12;
+const SMALLEST_PLAIN_EXPONENT = -6;
+
+/** A number as display text: at most 12 significant digits, in scientific notation when it does not fit. */
+export function formatNumber(value: string): string {
+  const rounded = new CalculatorDecimal(value).toSignificantDigits(SIGNIFICANT_DIGITS);
+  if (rounded.isZero()) return '0';
+  const isPlain = rounded.e >= SMALLEST_PLAIN_EXPONENT && rounded.e < SIGNIFICANT_DIGITS;
+  return isPlain ? rounded.toFixed() : rounded.toExponential();
+}
+E
+npx vitest run 2>&1 | tail -30
+cat > src/domain/tokens.ts <<'E'
+import type { Operator } from './arithmetic';
+
+/** One part of an expression. A `result` is a number that was calculated, not typed. */
+export type Token =
+  | { readonly type: 'number'; readonly text: string }
+  | { readonly type: 'result'; readonly value: string }
+  | { readonly type: 'operator'; readonly operator: Operator }
+  | { readonly type: 'open' }
+  | { readonly type: 'close' };
+E
+cat > src/test/tokens.ts <<'E'
+import type { Operator } from '../domain/arithmetic';
+import type { Token } from '../domain/tokens';
+
+const symbols: Record<string, Operator> = { '+': 'add', '-': 'subtract', '*': 'multiply', '/': 'divide' };
+
+/** Test helper: an expression written with spaces, such as "( 2 + 3 ) * 4", as tokens. */
+export function tokensOf(expression: string): Token[] {
+  return expression.split(' ').map((part): Token => {
+    if (part === '(') return { type: 'open' };
+    if (part === ')') return { type: 'close' };
+    const operator = symbols[part];
+    return operator ? { type: 'operator', operator } : { type: 'number', text: part };
+  });
+}
+E
+cat > src/domain/evaluate.test.ts <<'E'
+import { tokensOf } from '../test/tokens';
+import { evaluate } from './evaluate';
+
+describe('evaluate', () => {
+  it.each([
+    ['7', '7'],
+    ['5.', '5'],
+    ['2 + 3 * 4', '14'],
+    ['2 * 3 + 4', '10'],
+    ['10 - 4 - 3', '3'],
+    ['100 / 10 / 2', '5'],
+    ['8 / 2 * 4', '16'],
+    ['( 2 + 3 ) * 4', '20'],
+    ['2 * ( 3 + ( 4 - 1 ) ) / 3', '4'],
+    ['20 - ( 5 - 2 )', '17'],
+    ['- 5 + 3', '-2'],
+    ['5 * ( - 3 )', '-15'],
+    ['- ( 2 + 3 ) * 2', '-10'],
+  ])('%s = %s', (expression, value) => {
+    expect(evaluate(tokensOf(expression))).toEqual({ ok: true, value });
+  });
+
+  it('closes the parentheses left open', () => {
+    expect(evaluate(tokensOf('2 * ( 3 + ( 4 - 1'))).toEqual({ ok: true, value: '12' });
+  });
+
+  it('continues from an earlier result', () => {
+    const tokens = [{ type: 'result', value: '-1.5' } as const, ...tokensOf('* 2')];
+    expect(evaluate(tokens)).toEqual({ ok: true, value: '-3' });
+  });
+
+  it.each([
+    ['1 / 0 + 2', 'divisionByZero'],
+    ['2 + 1 / ( 3 - 3 )', 'divisionByZero'],
+    ['( 1 / 0 ) * 2', 'divisionByZero'],
+    ['- ( 1 / 0 )', 'divisionByZero'],
+    ['1e60 * 1e60', 'overflow'],
+  ])('%s fails with %s', (expression, error) => {
+    expect(evaluate(tokensOf(expression))).toEqual({ ok: false, error });
+  });
+});
+E
+echo ------; npx vitest run src/domain/evaluate.test.ts 2>&1 | grep -E "Error|FAIL|Tests|Files"
+description:
+Write the arithmetic, see it pass, then run the evaluator's failing tests
+
+--- tool output ---
+ RUN  v5.1.2 C:/Users/USER/Documents/dev/hebrew-calculator
+
+
+ Test Files  2 passed (2)
+      Tests  20 passed (20)
+   Start at  16:12:53
+   Duration  2.38s (environment 78%, setup 14%, import 4%, transform 3%, worker 2%, tests 1%)
+
+------
+ FAIL  src/domain/evaluate.test.ts [ src/domain/evaluate.test.ts ]
+Error: Failed to resolve import "./evaluate" from "src/domain/evaluate.test.ts". Does the file exist?
+ Test Files  1 failed (1)
+      Tests  no tests
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+=== USER (sent while Claude was working) · 14:12:51 UTC ===
+אנא עדכן אותי, לפני הכל, בבחירת השפה וכן באופן הפעלת האפליקציה: האם בדפדפן או כאפליקציית WINDOWS?
+
+=== CLAUDE · 14:13:11 UTC ===
+**שפה:** TypeScript, עם React לממשק ו-Vite להרצה ולבנייה.
+
+**הפעלה:** בדפדפן, מקומית על המחשב, ולא כאפליקציית Windows. אין שרת חיצוני, ענן או מסד נתונים. מפעילים עם `npm install` ואז `npm run dev`, ופותחים את הכתובת המקומית שמוצגת. צריך Node.js מותקן.
+
+**למה דפדפן:**
+- **הבודקים:** האפליקציה תרוץ אצלם גם ב-Windows, גם ב-Mac וגם ב-Linux.
+- **נפח:** אפליקציית Windows ארוזה ב-Electron שוקלת הרבה יותר ממגבלת ה-5MB של ה-ZIP. אפשר להגיש רק את הקוד שלה, אבל אז הבודקים יצטרכו לבנות אותה בעצמם.
+- **עברית:** דפדפן תומך היטב בכתיבה מימין לשמאל.
+
+החיסרון הוא שאין קובץ EXE שנפתח בלחיצה כפולה.
+
+**איפה אני עומד:** עצרתי לפני הממשק כדי שתוכל להחליט.
+- העיצוב המעודכן עם הסוגריים שמור ב-git.
+- ארבע הפעולות ותצוגת המספרים כתובות, וכל 20 הבדיקות שלהן עוברות. הן עוד לא ב-commit.
+- הבדיקות לחישוב ביטוי עם סוגריים כתובות, והקוד שלהן הוא השלב הבא.
+
+הקוד הזה לא תלוי בדפדפן, ולכן יישאר כמו שהוא גם אם תעדיף אפליקציית Windows.
+
+להמשיך עם אפליקציה שרצה בדפדפן?
+
+=== USER · 14:18:05 UTC ===
+כן, בדפדפן
+
+--- tool call: mcp__ccd_turn__update_plan ---
+intro:
+ממשיך עם אפליקציית דפדפן: קודם חישוב הביטויים עם הסוגריים, ואז הממשק.
+scope:
+continuation
+items:
+[
+  {
+    "content": "חישוב ביטויים עם סוגריים",
+    "status": "in_progress"
+  },
+  {
+    "content": "עריכת הביטוי וניהול המצב",
+    "status": "pending"
+  },
+  {
+    "content": "ממשק בעברית ומקלדת",
+    "status": "pending"
+  },
+  {
+    "content": "אימות מלא ובדיקה בדפדפן",
+    "status": "pending"
+  },
+  {
+    "content": "README, יומן החלטות ותמליל",
+    "status": "pending"
+  },
+  {
+    "content": "העלאה ל-GitHub ואריזת ZIP",
+    "status": "pending"
+  }
+]
+
+--- tool output ---
+Plan shown (6 steps).
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+T="
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git add .gitignore package.json package-lock.json tsconfig.json vite.config.ts eslint.config.js src/test/setup.ts src/domain/{arithmetic,formatNumber}* src/domain/decimal.ts && git commit -qm "Arithmetic and number format: exact decimals, division by zero, overflow$T"
+cat > src/domain/evaluate.ts <<'E'
+import { calculate, type CalculationResult, type Operator } from './arithmetic';
+import type { Token } from './tokens';
+
+/** The binary operators by level, from the one calculated last to the one calculated first. */
+const LEVELS: readonly (readonly Operator[])[] = [
+  ['add', 'subtract'],
+  ['multiply', 'divide'],
+];
+
+/**
+ * The value of a complete expression, by the usual order of operations. Parentheses left open are
+ * closed at its end. The caller makes sure that the expression is valid (see editExpression.ts).
+ */
+export function evaluate(tokens: readonly Token[]): CalculationResult {
+  let position = 0;
+
+  function readLevel(level: number): CalculationResult {
+    const operators = LEVELS[level];
+    if (!operators) return readOperand();
+
+    let left = readLevel(level + 1);
+    for (;;) {
+      const token = tokens[position];
+      if (token?.type !== 'operator' || !operators.includes(token.operator)) return left;
+      position += 1;
+      const right = readLevel(level + 1);
+      left = combine(token.operator, left, right);
+    }
+  }
+
+  function readOperand(): CalculationResult {
+    const token = tokens[position];
+    position += 1;
+    switch (token?.type) {
+      case 'number':
+        return { ok: true, value: token.text };
+      case 'result':
+        return { ok: true, value: token.value };
+      case 'open': {
+        const inner = readLevel(0);
+        position += 1; // the closing parenthesis, or the end of the expression
+        return inner;
+      }
+      case 'operator': // a minus sign
+        return combine('subtract', { ok: true, value: '0' }, readOperand());
+      default:
+        throw new Error('The expression is incomplete');
+    }
+  }
+
+  const result = readLevel(0);
+  // A lone number is calculated too, so that "5." becomes 5.
+  return combine('add', result, { ok: true, value: '0' });
+}
+
+/** One operation on two results: the first error, if there is one, is the answer. */
+function combine(operator: Operator, left: CalculationResult, right: CalculationResult): CalculationResult {
+  if (!left.ok) return left;
+  if (!right.ok) return right;
+  return calculate(operator, left.value, right.value);
+}
+E
+python - <<'E'
+p='src/domain/evaluate.test.ts'; s=open(p,encoding='utf-8').read()
+i=s.rindex("});")
+s=s[:i]+"""
+  it('refuses an incomplete expression', () => {
+    expect(() => evaluate(tokensOf('2 +'))).toThrow('The expression is incomplete');
+  });
+});
+"""
+open(p,'w',encoding='utf-8',newline='\n').write(s)
+E
+npx vitest run 2>&1 | grep -vE "^$"|tail -30
+description:
+Commit the arithmetic, write the evaluator and run its tests
+
+--- tool output ---
+ RUN  v5.1.2 C:/Users/USER/Documents/dev/hebrew-calculator
+ Test Files  3 passed (3)
+      Tests  41 passed (41)
+   Start at  16:18:19
+   Duration  2.49s (environment 84%, setup 11%, transform 1%, import 1%, worker 1%)
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+git add -A && git commit -qm "Expression evaluator: parentheses and the usual order of operations
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+cat > src/domain/calculator.test.ts <<'E'
+import { tokensOf } from '../test/tokens';
+import { calculatorReducer, initialState, type CalculatorAction, type CalculatorState } from './calculator';
+
+const actions: Record<string, CalculatorAction> = {
+  '+': { type: 'operator', operator: 'add' },
+  '-': { type: 'operator', operator: 'subtract' },
+  '*': { type: 'operator', operator: 'multiply' },
+  '/': { type: 'operator', operator: 'divide' },
+  '(': { type: 'open' },
+  ')': { type: 'close' },
+  '.': { type: 'decimal' },
+  '=': { type: 'equals' },
+  C: { type: 'clear' },
+  '<': { type: 'backspace' },
+};
+
+/** The state after a row of keys, such as "12+3=". */
+function press(keys: string, from: CalculatorState = initialState): CalculatorState {
+  return [...keys].reduce(
+    (state, key) => calculatorReducer(state, actions[key] ?? { type: 'digit', digit: key }),
+    from,
+  );
+}
+
+const result = (value: string) => [{ type: 'result', value }];
+
+describe('typing an expression', () => {
+  it.each([
+    ['a number', '120', '120'],
+    ['a number without leading zeros', '007', '7'],
+    ['a decimal', '3.14', '3.14'],
+    ['a decimal that starts with the point', '.5', '0.5'],
+    ['a second point is ignored', '1.2.3', '1.23'],
+    ['zeros after the point', '1.00', '1.00'],
+    ['at most 12 digits', '1234567890123', '123456789012'],
+    ['12 digits besides the point', '1.234567890123', '1.23456789012'],
+    ['operators', '2+3*4', '2 + 3 * 4'],
+    ['an operator replaces the one before it', '2+*3', '2 * 3'],
+    ['a decimal after an operator', '2+.5', '2 + 0.5'],
+    ['a minus sign at the start', '-5', '- 5'],
+    ['a minus sign after an open parenthesis', '2*(-5)', '2 * ( - 5 )'],
+    ['an operator does not replace a minus sign', '-+5', '- 5'],
+    ['only a minus may follow an open parenthesis', '(*5', '( 5'],
+    ['nested parentheses', '((1+2)*3)', '( ( 1 + 2 ) * 3 )'],
+    ['a closing parenthesis with nothing open is ignored', '1+2)', '1 + 2'],
+    ['empty parentheses cannot be closed', '()5', '( 5'],
+    ['parentheses cannot be closed after an operator', '(1+)2', '( 1 + 2'],
+    ['a number before a parenthesis multiplies it', '2(3', '2 * ( 3'],
+    ['a parenthesis after a parenthesis multiplies it', '(2)(3', '( 2 ) * ( 3'],
+    ['a digit after a parenthesis multiplies it', '(2)3', '( 2 ) * 3'],
+    ['a point after a parenthesis multiplies it', '(2).5', '( 2 ) * 0.5'],
+  ])('%s: %s', (_name, keys, expression) => {
+    expect(press(keys).tokens).toEqual(tokensOf(expression));
+  });
+
+  it('ignores an operator other than minus at the start', () => {
+    expect(press('*')).toBe(initialState);
+  });
+
+  it('stops at 100 parts, even when a key is held down', () => {
+    const full = press('('.repeat(5000));
+    expect(full.tokens).toHaveLength(100);
+    expect(press('-', full)).toBe(full);
+  });
+
+  it('calculates a full expression', () => {
+    expect(press('('.repeat(98) + '7=').tokens).toEqual(result('7'));
+  });
+});
+
+describe('equals', () => {
+  it.each([
+    ['2+3*4=', '14'],
+    ['(2+3)*4=', '20'],
+    ['0.1+0.2=', '0.3'],
+    ['1/3*3=', '0.9999999999999999999999999999999999'],
+    ['5*(-3)=', '-15'],
+  ])('%s gives %s', (keys, value) => {
+    expect(press(keys).tokens).toEqual(result(value));
+  });
+
+  it('keeps the expression it calculated, with its parentheses closed', () => {
+    expect(press('2*((3+4=').completed).toEqual(tokensOf('2 * ( ( 3 + 4 ) )'));
+  });
+
+  it.each(['', '2+', '2*(', '-'])('does nothing after "%s"', (keys) => {
+    const before = press(keys);
+    expect(press('=', before)).toBe(before);
+  });
+
+  it('does nothing when pressed again', () => {
+    const before = press('2+3=');
+    expect(press('=', before)).toBe(before);
+  });
+});
+
+describe('after a result', () => {
+  it.each([
+    ['a digit', '7', '7'],
+    ['the point', '.', '0.'],
+    ['an open parenthesis', '(', '('],
+  ])('%s starts a new expression', (_name, key, expression) => {
+    expect(press('2+3=' + key)).toEqual({ tokens: tokensOf(expression), completed: null, error: null });
+  });
+
+  it('an operator continues from the result', () => {
+    expect(press('2+3=*4=').tokens).toEqual(result('20'));
+  });
+
+  it('a closing parenthesis is ignored', () => {
+    const before = press('2+3=');
+    expect(press(')', before)).toBe(before);
+  });
+
+  it('backspace removes the whole result', () => {
+    expect(press('1/3=<')).toEqual(initialState);
+  });
+});
+
+describe('errors', () => {
+  it('reports a division by zero, with its expression', () => {
+    expect(press('5/0=')).toEqual({ tokens: [], completed: tokensOf('5 / 0'), error: 'divisionByZero' });
+  });
+
+  it('stays until a valid key is pressed', () => {
+    const error = press('5/0=');
+    expect(press('*)=', error)).toBe(error);
+  });
+
+  it.each([
+    ['7', tokensOf('7')],
+    ['-', tokensOf('-')],
+    ['<', []],
+    ['C', []],
+  ])('%s starts again', (key, tokens) => {
+    expect(press('5/0=' + key)).toEqual({ tokens, completed: null, error: null });
+  });
+});
+
+describe('correcting', () => {
+  it.each([
+    ['a digit', '123<', '12'],
+    ['a whole number', '2+3<', '2 +'],
+    ['an operator', '2+<', '2'],
+    ['a parenthesis', '(2)<', '( 2'],
+  ])('backspace removes %s', (_name, keys, expression) => {
+    expect(press(keys).tokens).toEqual(tokensOf(expression));
+  });
+
+  it('backspace on an empty expression does nothing', () => {
+    expect(press('<')).toBe(initialState);
+  });
+
+  it('clear removes everything', () => {
+    expect(press('2*(3+4C')).toEqual(initialState);
+  });
+});
+E
+npx vitest run src/domain/calculator.test.ts 2>&1 | grep -E "Error|Tests|Files"
+cat > src/domain/editExpression.ts <<'E'
+import type { Operator } from './arithmetic';
+import type { Token } from './tokens';
+
+export type ExpressionEdit =
+  | { readonly type: 'digit'; readonly digit: string }
+  | { readonly type: 'decimal' }
+  | { readonly type: 'operator'; readonly operator: Operator }
+  | { readonly type: 'open' }
+  | { readonly type: 'close' }
+  | { readonly type: 'backspace' };
+
+type Tokens = readonly Token[];
+
+const MAX_DIGITS = 12;
+const MAX_TOKENS = 100;
+const TIMES: Token = { type: 'operator', operator: 'multiply' };
+
+/** The expression after a key. A key that cannot come next returns the same expression. */
+export function editExpression(tokens: Tokens, edit: ExpressionEdit): Tokens {
+  const edited = apply(tokens, edit);
+  return edited.length > MAX_TOKENS ? tokens : edited;
+}
+
+/** Whether the expression can be calculated: it ends with a value. */
+export function isComplete(tokens: Tokens): boolean {
+  const last = tokens.at(-1);
+  return last?.type === 'number' || last?.type === 'result' || last?.type === 'close';
+}
+
+/** The expression with its open parentheses closed. */
+export function closeParentheses(tokens: Tokens): Tokens {
+  return [...tokens, ...Array.from({ length: openCount(tokens) }, (): Token => ({ type: 'close' }))];
+}
+
+function apply(tokens: Tokens, edit: ExpressionEdit): Tokens {
+  switch (edit.type) {
+    case 'digit':
+      return editNumber(tokens, (text) => appendDigit(text, edit.digit));
+    case 'decimal':
+      return editNumber(tokens, appendPoint);
+    case 'operator':
+      return addOperator(tokens, edit.operator);
+    case 'open':
+      return [...beforeNewValue(tokens), { type: 'open' }];
+    case 'close':
+      return openCount(tokens) > 0 && isComplete(tokens) ? [...tokens, { type: 'close' }] : tokens;
+    case 'backspace':
+      return removeLast(tokens);
+  }
+}
+
+/** Changes the number being typed, or starts a new one. */
+function editNumber(tokens: Tokens, change: (text: string) => string): Tokens {
+  const last = tokens.at(-1);
+  if (last?.type === 'number') return [...tokens.slice(0, -1), { type: 'number', text: change(last.text) }];
+  return [...beforeNewValue(tokens), { type: 'number', text: change('0') }];
+}
+
+function appendDigit(text: string, digit: string): string {
+  if (text === '0') return digit;
+  return text.replace('.', '').length < MAX_DIGITS ? text + digit : text;
+}
+
+function appendPoint(text: string): string {
+  return text.includes('.') ? text : `${text}.`;
+}
+
+/** What a new value follows: nothing after a result, and a multiplication sign after another value. */
+function beforeNewValue(tokens: Tokens): Tokens {
+  if (tokens.at(-1)?.type === 'result') return [];
+  return isComplete(tokens) ? [...tokens, TIMES] : tokens;
+}
+
+function addOperator(tokens: Tokens, operator: Operator): Tokens {
+  const added: Token = { type: 'operator', operator };
+  if (isComplete(tokens)) return [...tokens, added];
+  if (expectsSign(tokens)) return operator === 'subtract' ? [...tokens, added] : tokens;
+
+  const beforeLast = tokens.slice(0, -1);
+  return expectsSign(beforeLast) ? tokens : [...beforeLast, added]; // a minus sign is not replaced
+}
+
+/** Whether a minus here would be a sign: at the start, or right after an open parenthesis. */
+function expectsSign(tokens: Tokens): boolean {
+  return tokens.length === 0 || tokens.at(-1)?.type === 'open';
+}
+
+function removeLast(tokens: Tokens): Tokens {
+  const last = tokens.at(-1);
+  if (!last) return tokens;
+  const beforeLast = tokens.slice(0, -1);
+  return last.type === 'number' && last.text.length > 1
+    ? [...beforeLast, { type: 'number', text: last.text.slice(0, -1) }]
+    : beforeLast;
+}
+
+function openCount(tokens: Tokens): number {
+  return tokens.filter(({ type }) => type === 'open').length - tokens.filter(({ type }) => type === 'close').length;
+}
+E
+cat > src/domain/calculator.ts <<'E'
+import type { CalculationError } from './arithmetic';
+import { closeParentheses, editExpression, isComplete, type ExpressionEdit } from './editExpression';
+import { evaluate } from './evaluate';
+import type { Token } from './tokens';
+
+export interface CalculatorState {
+  /** The expression being typed; after `=`, the result alone; after an error, empty. */
+  readonly tokens: readonly Token[];
+  /** The expression that `=` calculated, until the next key. */
+  readonly completed: readonly Token[] | null;
+  readonly error: CalculationError | null;
+}
+
+export type CalculatorAction = ExpressionEdit | { readonly type: 'equals' } | { readonly type: 'clear' };
+
+export const initialState: CalculatorState = { tokens: [], completed: null, error: null };
+
+/** The state after a key. A key that does nothing returns the same state. */
+export function calculatorReducer(state: CalculatorState, action: CalculatorAction): CalculatorState {
+  switch (action.type) {
+    case 'clear':
+      return initialState;
+    case 'equals':
+      return calculateExpression(state);
+    case 'backspace':
+      return state.error ? initialState : edit(state, action);
+    default:
+      return edit(state, action);
+  }
+}
+
+function edit(state: CalculatorState, action: ExpressionEdit): CalculatorState {
+  const tokens = editExpression(state.tokens, action);
+  return tokens === state.tokens ? state : { tokens, completed: null, error: null };
+}
+
+function calculateExpression(state: CalculatorState): CalculatorState {
+  const isResult = state.tokens.length === 1 && state.tokens[0]?.type === 'result';
+  if (isResult || !isComplete(state.tokens)) return state;
+
+  const completed = closeParentheses(state.tokens);
+  const result = evaluate(completed);
+  return result.ok
+    ? { tokens: [{ type: 'result', value: result.value }], completed, error: null }
+    : { tokens: [], completed, error: result.error };
+}
+E
+npx vitest run 2>&1 | grep -vE "^$"|tail -60
+description:
+Write the calculator state tests, see them fail, then write the code
+
+--- tool call: mcp__ccd_turn__update_plan ---
+advance:
+true
+
+--- tool output ---
+Error: Failed to resolve import "./calculator" from "src/domain/calculator.test.ts". Does the file exist?
+ Test Files  1 failed (1)
+      Tests  no tests
+ RUN  v5.1.2 C:/Users/USER/Documents/dev/hebrew-calculator
+ Test Files  4 passed (4)
+      Tests  96 passed (96)
+   Start at  16:19:08
+   Duration  2.79s (environment 84%, setup 11%, transform 2%, worker 1%, import 1%, tests 1%)
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+--- tool output ---
+Plan updated: step 2 of 6 is in progress. App actions available now: create_pr.
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+git add -A && git commit -qm "Calculator state: the expression editor, results, errors and corrections
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+cat > src/ui/App.test.tsx <<'E'
+import { createEvent, fireEvent, render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import { App } from './App';
+
+const button = (name: string) => screen.getByRole('button', { name });
+const display = () => screen.getByRole('status', { name: 'תצוגה' });
+const expression = () => screen.getByTestId('expression');
+
+async function click(...names: string[]) {
+  for (const name of names) await userEvent.click(button(name));
+}
+
+beforeEach(() => {
+  render(<App />);
+});
+
+describe('the screen', () => {
+  it('has a Hebrew title, and starts at zero', () => {
+    expect(screen.getByRole('heading', { name: 'מחשבון' })).toBeInTheDocument();
+    expect(display()).toHaveTextContent(/^0$/);
+  });
+
+  it('names every key that is not a digit in Hebrew', () => {
+    const names = ['ניקוי', 'מחיקת תו', 'פתיחת סוגריים', 'סגירת סוגריים', 'חיבור', 'חיסור', 'כפל', 'חילוק', 'נקודה עשרונית', 'שווה'];
+    for (const name of names) expect(button(name)).toBeInTheDocument();
+    expect(screen.getAllByRole('button')).toHaveLength(names.length + 10);
+  });
+});
+
+describe('calculating with the mouse', () => {
+  it.each([
+    [['8', 'חיבור', '2'], '10', '8 + 2 ='],
+    [['8', 'חיסור', '2'], '6', '8 − 2 ='],
+    [['8', 'כפל', '2'], '16', '8 × 2 ='],
+    [['8', 'חילוק', '2'], '4', '8 ÷ 2 ='],
+    [['2', 'חיסור', '8'], '−6', '2 − 8 ='],
+    [['1', 'חילוק', '3', 'כפל', '3'], '1', '1 ÷ 3 × 3 ='],
+    [['1', 'נקודה עשרונית', '5', 'חיבור', '2'], '3.5', '1.5 + 2 ='],
+  ])('%j gives %s', async (keys, result, calculated) => {
+    await click(...keys, 'שווה');
+    expect(display().textContent).toBe(result);
+    expect(expression().textContent).toBe(calculated);
+  });
+
+  it('shows the expression with its parentheses while it is typed', async () => {
+    await click('5', 'כפל', 'פתיחת סוגריים', 'חיסור', '3', 'חיבור', '1', 'סגירת סוגריים');
+    expect(display().textContent).toBe('5 × (−3 + 1)');
+    expect(expression().textContent).toBe('');
+    await click('שווה');
+    expect(display().textContent).toBe('−10');
+  });
+
+  it('corrects with backspace, and starts again with clear', async () => {
+    await click('1', '2', 'מחיקת תו');
+    expect(display().textContent).toBe('1');
+    await click('ניקוי');
+    expect(display().textContent).toBe('0');
+  });
+
+  it('explains a division by zero in Hebrew', async () => {
+    await click('5', 'חילוק', '0', 'שווה');
+    expect(display()).toHaveTextContent('אי אפשר לחלק באפס');
+    expect(expression().textContent).toBe('5 ÷ 0 =');
+    await click('7');
+    expect(display().textContent).toBe('7');
+  });
+
+  it('explains a result that is too large', async () => {
+    await userEvent.keyboard(Array(9).fill('999999999999').join('*') + '=');
+    expect(display()).toHaveTextContent('התוצאה גדולה מדי');
+  });
+});
+
+describe('calculating with the keyboard', () => {
+  it.each([
+    ['(2+3)*4{Enter}', '20'],
+    ['9/3-1=', '2'],
+    ['1.5+1,5=', '3'],
+    ['12{Backspace}', '1'],
+    ['12{Escape}', '0'],
+    ['12{Delete}', '0'],
+    ['1a2', '12'],
+  ])('%s gives %s', async (keys, result) => {
+    await userEvent.keyboard(keys);
+    expect(display().textContent).toBe(result);
+  });
+
+  it('Enter calculates after a digit was clicked, and does not press the digit again', async () => {
+    await click('2', 'חיבור', '3');
+    await userEvent.keyboard('{Enter}');
+    expect(display().textContent).toBe('5');
+  });
+
+  it('Enter presses the key reached with Tab', async () => {
+    button('7').focus();
+    await userEvent.keyboard('{Enter}');
+    expect(display().textContent).toBe('7');
+  });
+
+  it('leaves shortcuts to the browser', async () => {
+    await userEvent.keyboard('{Control>}1{/Control}{Meta>}2{/Meta}{Alt>}3{/Alt}');
+    expect(display().textContent).toBe('0');
+  });
+
+  it('keeps the browser from handling a key it uses, such as the quick find of "/"', () => {
+    const used = createEvent.keyDown(window, { key: '/' });
+    const unused = createEvent.keyDown(window, { key: 'F5' });
+    fireEvent(window, used);
+    fireEvent(window, unused);
+    expect(used.defaultPrevented).toBe(true);
+    expect(unused.defaultPrevented).toBe(false);
+  });
+});
+E
+npx vitest run src/ui 2>&1 | grep -E "Error:|Tests|Files"
+cat > src/strings/he.ts <<'E'
+import type { CalculationError } from '../domain/arithmetic';
+
+/** All the text of the interface. */
+export const he = {
+  title: 'מחשבון',
+  display: 'תצוגה',
+  keypad: 'מקשים',
+  keys: {
+    clear: 'ניקוי',
+    backspace: 'מחיקת תו',
+    open: 'פתיחת סוגריים',
+    close: 'סגירת סוגריים',
+    add: 'חיבור',
+    subtract: 'חיסור',
+    multiply: 'כפל',
+    divide: 'חילוק',
+    decimal: 'נקודה עשרונית',
+    equals: 'שווה',
+  },
+  errors: {
+    divisionByZero: 'אי אפשר לחלק באפס',
+    overflow: 'התוצאה גדולה מדי',
+  } satisfies Record<CalculationError, string>,
+};
+E
+cat > src/ui/operatorSymbols.ts <<'E'
+import type { Operator } from '../domain/arithmetic';
+
+export const operatorSymbols: Record<Operator, string> = {
+  add: '+',
+  subtract: '−',
+  multiply: '×',
+  divide: '÷',
+};
+E
+cat > src/ui/presentation.ts <<'E'
+import type { CalculatorState } from '../domain/calculator';
+import { formatNumber } from '../domain/formatNumber';
+import type { Token } from '../domain/tokens';
+import { he } from '../strings/he';
+import { operatorSymbols } from './operatorSymbols';
+
+/** The main line: an error, the expression being typed, or the result. */
+export function mainText({ tokens, error }: CalculatorState): string {
+  if (error) return he.errors[error];
+  return tokens.length > 0 ? expressionText(tokens) : '0';
+}
+
+/** The small line above it: the expression that was calculated. */
+export function completedText({ completed }: CalculatorState): string {
+  return completed ? `${expressionText(completed)} =` : '';
+}
+
+function expressionText(tokens: readonly Token[]): string {
+  return tokens.map((token, index) => tokenText(token, tokens[index - 1])).join('');
+}
+
+function tokenText(token: Token, previous: Token | undefined): string {
+  switch (token.type) {
+    case 'number':
+      return token.text;
+    case 'result':
+      return formatNumber(token.value).replace('-', operatorSymbols.subtract);
+    case 'open':
+      return '(';
+    case 'close':
+      return ')';
+    case 'operator': {
+      const symbol = operatorSymbols[token.operator];
+      const isSign = !previous || previous.type === 'open';
+      return isSign ? symbol : ` ${symbol} `;
+    }
+  }
+}
+E
+cat > src/ui/keypadLayout.ts <<'E'
+import type { Operator } from '../domain/arithmetic';
+import type { CalculatorAction } from '../domain/calculator';
+import { he } from '../strings/he';
+import { operatorSymbols } from './operatorSymbols';
+
+export interface Key {
+  readonly label: string;
+  /** What a screen reader says. */
+  readonly name: string;
+  readonly kind: 'digit' | 'operator' | 'edit' | 'equals';
+  readonly action: CalculatorAction;
+}
+
+const digit = (value: string): Key => ({
+  label: value,
+  name: value,
+  kind: 'digit',
+  action: { type: 'digit', digit: value },
+});
+
+const operator = (value: Operator): Key => ({
+  label: operatorSymbols[value],
+  name: he.keys[value],
+  kind: 'operator',
+  action: { type: 'operator', operator: value },
+});
+
+/** The keys in rows of four, from left to right. */
+export const keypadLayout: readonly Key[] = [
+  { label: 'C', name: he.keys.clear, kind: 'edit', action: { type: 'clear' } },
+  { label: '(', name: he.keys.open, kind: 'edit', action: { type: 'open' } },
+  { label: ')', name: he.keys.close, kind: 'edit', action: { type: 'close' } },
+  operator('divide'),
+  digit('7'),
+  digit('8'),
+  digit('9'),
+  operator('multiply'),
+  digit('4'),
+  digit('5'),
+  digit('6'),
+  operator('subtract'),
+  digit('1'),
+  digit('2'),
+  digit('3'),
+  operator('add'),
+  digit('0'),
+  { label: '.', name: he.keys.decimal, kind: 'digit', action: { type: 'decimal' } },
+  { label: '⌫', name: he.keys.backspace, kind: 'edit', action: { type: 'backspace' } },
+  { label: '=', name: he.keys.equals, kind: 'equals', action: { type: 'equals' } },
+];
+E
+cat > src/ui/keyboardMap.ts <<'E'
+import type { CalculatorAction } from '../domain/calculator';
+
+const actions = new Map<string, CalculatorAction>([
+  ...[...'0123456789'].map((digit): [string, CalculatorAction] => [digit, { type: 'digit', digit }]),
+  ['.', { type: 'decimal' }],
+  [',', { type: 'decimal' }], // the decimal key of some numeric keypads
+  ['+', { type: 'operator', operator: 'add' }],
+  ['-', { type: 'operator', operator: 'subtract' }],
+  ['*', { type: 'operator', operator: 'multiply' }],
+  ['/', { type: 'operator', operator: 'divide' }],
+  ['(', { type: 'open' }],
+  [')', { type: 'close' }],
+  ['=', { type: 'equals' }],
+  ['Enter', { type: 'equals' }],
+  ['Backspace', { type: 'backspace' }],
+  ['Escape', { type: 'clear' }],
+  ['Delete', { type: 'clear' }],
+]);
+
+/** What a keyboard key does in the calculator, if anything. */
+export function actionForKey(key: string): CalculatorAction | undefined {
+  return actions.get(key);
+}
+E
+cat > src/ui/useKeyboard.ts <<'E'
+import { useEffect } from 'react';
+import type { CalculatorAction } from '../domain/calculator';
+import { actionForKey } from './keyboardMap';
+
+/** Sends the calculator the keys typed anywhere on the page. */
+export function useKeyboard(dispatch: (action: CalculatorAction) => void): void {
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
+      // Enter on a key reached with Tab presses that key.
+      if (event.key === 'Enter' && event.target instanceof HTMLButtonElement) return;
+
+      const action = actionForKey(event.key);
+      if (!action) return;
+      event.preventDefault();
+      dispatch(action);
+    }
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [dispatch]);
+}
+E
+cat > src/ui/Display.tsx <<'E'
+import { he } from '../strings/he';
+
+interface DisplayProps {
+  readonly completed: string;
+  readonly main: string;
+  readonly isError: boolean;
+}
+
+export function Display({ completed, main, isError }: DisplayProps) {
+  return (
+    <div className="display">
+      <div className="display-expression" data-testid="expression" dir="ltr">
+        {completed}
+      </div>
+      <div className="display-scroll">
+        <output
+          className={isError ? 'display-main display-error' : 'display-main'}
+          aria-label={he.display}
+          dir={isError ? 'rtl' : 'ltr'}
+        >
+          {main}
+        </output>
+      </div>
+    </div>
+  );
+}
+E
+cat > src/ui/Keypad.tsx <<'E'
+import type { CalculatorAction } from '../domain/calculator';
+import { he } from '../strings/he';
+import { keypadLayout } from './keypadLayout';
+
+interface KeypadProps {
+  readonly onPress: (action: CalculatorAction) => void;
+}
+
+export function Keypad({ onPress }: KeypadProps) {
+  return (
+    <div className="keypad" role="group" aria-label={he.keypad} dir="ltr">
+      {keypadLayout.map(({ label, name, kind, action }) => (
+        <button
+          key={label}
+          type="button"
+          className={`key key-${kind}`}
+          aria-label={name}
+          // A click leaves the focus where it was, so that Enter then calculates instead of pressing this key again.
+          onMouseDown={(event) => event.preventDefault()}
+          onClick={() => onPress(action)}
+        >
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+E
+cat > src/ui/App.tsx <<'E'
+import { useReducer } from 'react';
+import { calculatorReducer, initialState } from '../domain/calculator';
+import { he } from '../strings/he';
+import { Display } from './Display';
+import { Keypad } from './Keypad';
+import { completedText, mainText } from './presentation';
+import { useKeyboard } from './useKeyboard';
+
+export function App() {
+  const [state, dispatch] = useReducer(calculatorReducer, initialState);
+  useKeyboard(dispatch);
+
+  return (
+    <main className="calculator">
+      <h1>{he.title}</h1>
+      <Display completed={completedText(state)} main={mainText(state)} isError={state.error !== null} />
+      <Keypad onPress={dispatch} />
+    </main>
+  );
+}
+E
+cat > src/main.tsx <<'E'
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { App } from './ui/App';
+import './ui/styles.css';
+
+const root = document.getElementById('root');
+if (!root) throw new Error('index.html has no #root element');
+createRoot(root).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+);
+E
+cat > index.html <<'E'
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231d4ed8'/><path d='M16 8v16M8 16h16' stroke='white' stroke-width='4' stroke-linecap='round'/></svg>" />
+    <title>מחשבון</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+E
+cat > src/ui/styles.css <<'E'
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#e8ecf3, #10141c);
+  --panel: light-dark(#ffffff, #1a202c);
+  --text: light-dark(#131a26, #f1f4f9);
+  --text-soft: light-dark(#55607a, #a3adc2);
+  --key: light-dark(#f1f4f9, #273042);
+  --key-edit: light-dark(#dde4ef, #36415a);
+  --key-operator: light-dark(#dbe6ff, #243a6b);
+  --accent: light-dark(#1d4ed8, #2f62e6);
+  --on-accent: #ffffff;
+  --error: light-dark(#b3261e, #ff9d94);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: var(--page);
+  color: var(--text);
+}
+
+#root {
+  inline-size: min(100%, 22rem);
+}
+
+.calculator {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 1.25rem;
+  background: var(--panel);
+  box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 15%);
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.display {
+  display: grid;
+  gap: 0.25rem;
+  min-inline-size: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.display-expression {
+  block-size: 1.5rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  white-space: nowrap;
+  text-align: right;
+  color: var(--text-soft);
+}
+
+/* The reversed column keeps a long expression scrolled to its end. */
+.display-scroll {
+  display: flex;
+  flex-direction: column-reverse;
+  block-size: 5.5rem;
+  overflow-y: auto;
+}
+
+.display-main {
+  font-size: 2rem;
+  line-height: 2.5rem;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.display-error {
+  font-size: 1.5rem;
+  color: var(--error);
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.key {
+  min-block-size: 3.5rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: var(--key);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.4rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.key-edit {
+  background: var(--key-edit);
+}
+
+.key-operator {
+  background: var(--key-operator);
+}
+
+.key-equals {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.key:hover {
+  filter: brightness(0.95);
+}
+
+.key:active {
+  filter: brightness(0.85);
+}
+
+.key:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+E
+npm run lint 2>&1 | tail -20; npm run coverage 2>&1 | grep -vE "^$" | tail -60; npm run build 2>&1 | tail -8
+description:
+Write failing interface tests, build the interface, then lint, test with coverage and build
+timeout:
+240000
+
+--- tool call: mcp__ccd_turn__update_plan ---
+advance:
+true
+
+--- tool output ---
+Error: Failed to resolve import "./App" from "src/ui/App.test.tsx". Does the file exist?
+ Test Files  1 failed (1)
+      Tests  no tests
+
+> hebrew-calculator@1.0.0 lint
+> eslint . && tsc --noEmit
+
+> hebrew-calculator@1.0.0 coverage
+> vitest run --coverage
+ RUN  v5.1.2 C:/Users/USER/Documents/dev/hebrew-calculator
+      Coverage enabled with v8
+ Test Files  5 passed (5)
+      Tests  120 passed (120)
+   Start at  16:20:18
+   Duration  12.15s (environment 57%, tests 28%, setup 9%, import 2%, worker 2%, transform 2%)
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
+No files with missing coverage.
+15 files fully covered.
+1 empty file skipped.
+=============================== Coverage summary ===============================
+Statements   : 100% ( 150/150 )
+Branches     : 100% ( 116/116 )
+Functions    : 100% ( 48/48 )
+Lines        : 100% ( 125/125 )
+================================================================================
+✓ 31 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.71 kB │ gzip:  0.46 kB
+dist/assets/index-R6Mg7XUa.css    2.23 kB │ gzip:  0.87 kB
+dist/assets/index-D5g_v3rK.js   257.53 kB │ gzip: 83.90 kB
+
+[32m✓ built in 168ms[39m
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+--- tool output ---
+Plan updated: step 3 of 6 is in progress. App actions available now: create_pr.
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator && git add -A && git commit -qm "Hebrew interface: display, keypad, keyboard
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" && npx vite preview --port 4317 --strictPort
+description:
+Commit the interface and serve the production build locally
+run_in_background:
+true
+
+--- tool call: mcp__ccd_turn__update_plan ---
+advance:
+true
+
+--- tool call: mcp__Claude_Browser__browser_batch ---
+actions:
+[
+  {
+    "name": "computer",
+    "input": {
+      "action": "wait",
+      "duration": 3
+    }
+  },
+  {
+    "name": "navigate",
+    "input": {
+      "url": "http://localhost:4317/"
+    }
+  },
+  {
+    "name": "resize_window",
+    "input": {
+      "width": 800,
+      "height": 700
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "key",
+      "text": "( 2 + 3 ) * 4",
+      "action_summary": "Types an expression in the calculator"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "screenshot"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "key",
+      "text": "Enter",
+      "action_summary": "Calculates the expression"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "screenshot"
+    }
+  }
+]
+
+--- tool output ---
+Command running in background with ID: bjco5b8k8. Output is being written to: C:\Users\USER\AppData\Local\Temp\claude\601cd4d5d8fa6966\42ba639d-0923-406c-900d-41744743f54a\tasks\bjco5b8k8.output. You will be notified when it completes — do not poll that file or sleep while waiting. Read the file only if the user asks for progress, or if you need a line it prints before you can go on, such as a server's ready line or port.
+Session cwd remains C:\Users\USER\Documents\dev\[private-project]; directory changes made by the backgrounded command do not apply to subsequent commands.
+
+--- tool output ---
+Plan updated: step 4 of 6 is in progress. App actions available now: create_pr.
+
+--- tool output ---
+[computer:wait] waited 3s
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מבדק מקצועי לכניסה לקורס AI · מאיצים להייטק" ("https://ai-course-premium-exam.vercel.app/")
+[navigate] navigated to http://localhost:4317/
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+[resize_window] Viewport set to 800x700 on this tab (scaled down to fit if larger than the pane). Reset it with preset "desktop" as soon as you finish testing; the desktop app also clears a size you set when your turn ends or the pane's width changes, so set it again if you still need it. To keep a size after your turn, the user can pick Mobile, Tablet, 1024 × 768 or 1280 × 800 in the pane's Viewport menu, where Responsive clears it; any other size you set again next turn.
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 800x700 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:key] pressed ( 2 + 3 ) * 4 x1
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 800x700 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:screenshot] Screenshot size: 800x700
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 800x700 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[image]
+[Image: source: C:\Users\USER\.claude\projects\[private-project-log-folder]\42ba639d-0923-406c-900d-41744743f54a\tool-results\mcp-Claude_Browser-blob-1797258046398-0o88j2.jpg]
+[computer:key] pressed Enter x1
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 800x700 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:screenshot] Screenshot size: 800x700
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 800x700 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[image]
+[Image: source: C:\Users\USER\.claude\projects\[private-project-log-folder]\42ba639d-0923-406c-900d-41744743f54a\tool-results\mcp-Claude_Browser-blob-1797258046398-6p0z7f.jpg]
+
+=== CLAUDE · 14:20:47 UTC ===
+הדף נראה חתוך בצילום. אבדוק אם זו תקלה בעיצוב או בצילום עצמו.
+
+--- tool call: mcp__Claude_Browser__browser_batch ---
+actions:
+[
+  {
+    "name": "javascript_tool",
+    "input": {
+      "action": "javascript_exec",
+      "text": "JSON.stringify({iw:innerWidth,ih:innerHeight,dpr:devicePixelRatio,sw:document.documentElement.scrollWidth,sh:document.documentElement.scrollHeight,vv:visualViewport.scale,r:document.querySelector('.calculator').getBoundingClientRect(),out:document.querySelector('output').textContent})"
+    }
+  },
+  {
+    "name": "resize_window",
+    "input": {
+      "width": 360,
+      "height": 640
+    }
+  },
+  {
+    "name": "navigate",
+    "input": {
+      "url": "http://localhost:4317/"
+    }
+  },
+  {
+    "name": "javascript_tool",
+    "input": {
+      "action": "javascript_exec",
+      "text": "JSON.stringify({iw:innerWidth,ih:innerHeight,dpr:devicePixelRatio,sw:document.documentElement.scrollWidth,sh:document.documentElement.scrollHeight,r:document.querySelector('.calculator').getBoundingClientRect()})"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "key",
+      "text": "1 2 3 4 5 6 7 8 9 * ( 9 8 7 6 5 4 3 2 1 - 1 2 3 4 5 6 7 8 ) / ( 4 5 6 7 8 9 + 1 2 3 4 5 6 7 8 9 0 - 5 5 5 5 5 5 5",
+      "action_summary": "Types a long expression in the calculator"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "screenshot"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "key",
+      "text": "Escape 5 / 0 =",
+      "action_summary": "Divides by zero in the calculator"
+    }
+  },
+  {
+    "name": "resize_window",
+    "input": {
+      "colorScheme": "light"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "screenshot"
+    }
+  }
+]
+
+--- tool output ---
+[javascript_tool:javascript_exec] "{\"iw\":800,\"ih\":700,\"dpr\":1.5,\"sw\":800,\"sh\":700,\"vv\":1,\"r\":{\"x\":224,\"y\":88.33333587646484,\"width\":352,\"height\":523.3333740234375,\"top\":88.33333587646484,\"right\":576,\"bottom\":611.6667098999023,\"left\":224},\"out\":\"20\"}"
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 800x700 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[resize_window] Viewport set to 360x640 on this tab (scaled down to fit if larger than the pane). Reset it with preset "desktop" as soon as you finish testing; the desktop app also clears a size you set when your turn ends or the pane's width changes, so set it again if you still need it. To keep a size after your turn, the user can pick Mobile, Tablet, 1024 × 768 or 1280 × 800 in the pane's Viewport menu, where Responsive clears it; any other size you set again next turn.
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[navigate] navigated to http://localhost:4317/
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[javascript_tool:javascript_exec] "{\"iw\":360,\"ih\":640,\"dpr\":2.0000000596046448,\"sw\":360,\"sh\":640,\"r\":{\"x\":16,\"y\":58.333335876464844,\"width\":328,\"height\":523.3333740234375,\"top\":58.333335876464844,\"right\":344,\"bottom\":581.6667098999023,\"left\":16}}"
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:key] pressed 1 2 3 4 5 6 7 8 9 * ( 9 8 7 6 5 4 3 2 1 - 1 2 3 4 5 6 7 8 ) / ( 4 5 6 7 8 9 + 1 2 3 4 5 6 7 8 9 0 - 5 5 5 5 5 5 5 x1
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:screenshot] Screenshot size: 540x960
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes). Clicks and zoom regions take positions in 540x960, not in the viewport's size.
+[image]
+[Image: source: C:\Users\USER\.claude\projects\[private-project-log-folder]\42ba639d-0923-406c-900d-41744743f54a\tool-results\mcp-Claude_Browser-blob-1797258056184-zwquh2.jpg]
+[computer:key] pressed Escape 5 / 0 = x1
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[resize_window] Color scheme emulation set to light on this tab; it survives reloads until you set the other value or the pane re-syncs the tab to the app theme.
+
+[... 16 more lines omitted]
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+sed -i 's|/\* The reversed column keeps a long expression scrolled to its end. \*/|/* The reversed column keeps a long expression scrolled to its end. The height is two whole lines. */|; s/block-size: 5.5rem;/block-size: 5rem;/' src/ui/styles.css
+npx vite build 2>&1 | tail -1
+git commit -qam "Display: show two whole lines, so a long expression is not cut mid-line
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+python - <<'E'
+import json,glob,os,collections
+f=os.path.expanduser('~/.claude/projects/[private-project-log-folder]/42ba639d-0923-406c-900d-41744743f54a.jsonl')
+print(os.path.exists(f), os.path.getsize(f))
+for i,l in enumerate(open(f,encoding='utf-8')):
+    d=json.loads(l); m=d.get('message') or {}
+    c=m.get('content') if isinstance(m,dict) else None
+    desc=[]
+    if isinstance(c,str): desc=['str:'+c[:70]]
+    elif c: desc=[b.get('type')+':'+str(b.get('text') or b.get('name') or '')[:60] for b in c]
+    print(i,d.get('type'),d.get('subtype',''),d.get('isMeta',''),(d.get('origin') or ''),d.get('timestamp','')[11:19],desc, '' if c else {k:str(v)[:90] for k,v in d.items() if k in('attachment','content','operation')})
+E
+description:
+Fix the display height, commit, and inspect the structure of this conversation's log
+
+--- tool call: mcp__Claude_Browser__browser_batch ---
+actions:
+[
+  {
+    "name": "computer",
+    "input": {
+      "action": "wait",
+      "duration": 4
+    }
+  },
+  {
+    "name": "navigate",
+    "input": {
+      "url": "http://localhost:4317/"
+    }
+  },
+  {
+    "name": "find",
+    "input": {
+      "query": "button"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "left_click",
+      "coordinate": [
+        103,
+        707
+      ],
+      "action_summary": "Clicks the 1 key"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "left_click",
+      "coordinate": [
+        436,
+        707
+      ],
+      "action_summary": "Clicks the plus key"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "left_click",
+      "coordinate": [
+        214,
+        707
+      ],
+      "action_summary": "Clicks the 2 key"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "key",
+      "text": "Enter",
+      "action_summary": "Calculates the sum"
+    }
+  },
+  {
+    "name": "javascript_tool",
+    "input": {
+      "action": "javascript_exec",
+      "text": "JSON.stringify([...document.querySelectorAll('.display-expression, output')].map(e=>e.textContent))"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "screenshot",
+      "scale": 0.5
+    }
+  },
+  {
+    "name": "read_console_messages",
+    "input": {}
+  }
+]
+
+--- tool output ---
+[32m✓ built in 142ms[39m
+True 1624597
+0 api-request-route     [] {}
+1 queue-operation    14:08:08 [] {'operation': 'enqueue', 'content': '���� ����� ����� ��������:\nhttps://ai-course-premium-exam.vercel.app/\n��� �� ������ �����.'}
+2 queue-operation    14:08:08 [] {'operation': 'dequeue'}
+3 attachment    14:08:08 [] {'attachment': "{'type': 'hook_success', 'hookName': 'SessionStart:startup', 'toolUseID': '1b997b00-0a4b-4"}
+4 attachment    14:08:08 [] {'attachment': "{'type': 'hook_additional_context', 'content': ['<EXTREMELY_IMPORTANT>\\nYou have superpowe"}
+5 user   {'kind': 'human'} 14:08:09 ['str:���� ����� ����� ��������:\nhttps://ai-course-premium-exam.vercel.app/\n'] 
+6 attachment    14:08:09 [] {'attachment': "{'type': 'environment', 'snapshot': {'workingDirectory': 'C:\\\\Users\\\\USER\\\\Documents\\\\dev\\"}
+7 attachment    14:08:09 [] {'attachment': "{'type': 'model', 'identity': {'modelId': 'claude-opus-5-5', 'marketingName': 'Opus 5.5', "}
+8 attachment    14:08:09 [] {'attachment': "{'type': 'deferred_tools_delta', 'addedNames': ['CronCreate', 'CronDelete', 'CronList', 'D"}
+9 attachment    14:08:09 [] {'attachment': "{'type': 'agent_listing_delta', 'addedTypes': ['claude', 'claude-code-guide', 'Explore', '"}
+10 attachment    14:08:09 [] {'attachment': "{'type': 'mcp_instructions_delta', 'addedNames': ['1a59c906-04da-521d-bda7-7f71b9f9e01c', "}
+11 attachment    14:08:09 [] {'attachment': "{'type': 'skill_listing', 'content': '- anthropic-skills:android-widget-builder: Makes, ch"}
+12 attachment    14:08:09 [] {'attachment': "{'type': 'auto_mode', 'autoModeConsentFlow': False, 'finishExposedWork': False, 'approvalW"}
+13 data-flow-records     [] {}
+14 last-prompt     [] {}
+15 api-request-route     [] {}
+16 custom-title     [] {}
+17 agent-name     [] {}
+18 file-history-snapshot     [] {}
+19 atis-latch     [] {}
+20 attachment    14:08:09 [] {'attachment': "{'type': 'instructions', 'files': [{'path': 'C:\\\\Users\\\\USER\\\\Documents\\\\dev\\\\[private-project]\\\\"}
+21 attachment    14:08:09 [] {'attachment': '{\'type\': \'session_context\', \'context\': {\'userEmail\': "The user\'s email address is vekslera'}
+22 attachment    14:08:09 [] {'attachment': "{'type': 'date', 'date': '2026-12-14'}"}
+23 attachment    14:08:09 [] {'attachment': "{'type': 'credential_org', 'organizationUuid': '312e2d5d-e04e-4af1-a787-1670be6e42d8', 'ac"}
+24 attachment    14:08:09 [] {'attachment': "{'type': 'remote_session_change', 'url': None, 'commit': 'Co-Authored-By: Claude Opus 5.5 "}
+25 attachment    14:08:09 [] {'attachment': '{\'type\': \'prompt_snapshot\', \'systemPrompt\': ["\\nYou are an agent working with the user tow'}
+26 last-prompt     [] {}
+27 custom-title     [] {}
+28 agent-name     [] {}
+29 atis-latch     [] {}
+30 api-request-route     [] {}
+31 custom-title     [] {}
+32 api-request-shape    14:08:09 [] {}
+33 api-request-blob     ['text:<system-reminder>\nCodebase and user instructions are shown b', "text:<system-reminder>\nAs you answer the user's questions, you ca", 'text:<system-reminder>\nAttribution for git commits and pull reque', 'text:���� ����� ����� ��������:\nhttps://ai-course-premium-exam.ve'] 
+34 api-request-blob     ['text:SessionStart hook additional context: <EXTREMELY_IMPORTANT>\n'] 
+35 api-request    14:08:09 [] {}
+36 last-prompt     [] {}
+37 custom-title     [] {}
+38 agent-name     [] {}
+39 atis-latch     [] {}
+40 api-request-route     [] {}
+41 tools-used     [] {}
+42 data-flow-records     [] {}
+43 assistant    14:08:11 ['thinking:'] 
+44 assistant    14:08:11 ['text:���� �� ������ ����� ����� �� �������.'] 
+45 assistant    14:08:13 ['tool_use:mcp__ccd_turn__update_plan'] 
+46 user    14:08:13 ['tool_result:'] 
+47 assistant    14:08:13 ['tool_use:mcp__Claude_Browser__navigate'] 
+48 assistant    14:08:14 ['tool_use:Skill'] 
+49 assistant    14:08:14 ['tool_use:Skill'] 
+50 tools-used     [] {}
+51 user    14:08:17 ['tool_result:'] 
+52 user    14:08:17 ['tool_result:'] 
+53 data-flow-records     [] {}
+54 user  True  14:08:17 ['text:Base directory for this skill: C:\\Users\\USER\\AppData\\Roaming'] 
+55 attachment    14:08:17 [] {'attachment': "{'type': 'deferred_tools_delta', 'addedNames': ['mcp__easel__chart'], 'addedLines': ['mcp_"}
+56 attachment    14:08:17 [] {'attachment': "{'type': 'mcp_instructions_delta', 'addedNames': ['easel'], 'addedBlocks': ['## easel\\nToo"}
+57 attachment    14:08:17 [] {'attachment': "{'type': 'command_permissions', 'allowedTools': []}"}
+[... 206 more lines omitted]
+
+--- tool output ---
+[computer:wait] waited 4s
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[navigate] navigated to http://localhost:4317/
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[find] Found 20 match(es) for "button":
+- button "ניקוי" [ref_3005] type="button"
+- button "פתיחת סוגריים" [ref_3006] type="button"
+- button "סגירת סוגריים" [ref_3007] type="button"
+- button "חילוק" [ref_3008] type="button"
+- button "7" [ref_3009] type="button"
+- button "8" [ref_3010] type="button"
+- button "9" [ref_3011] type="button"
+- button "כפל" [ref_3012] type="button"
+- button "4" [ref_3013] type="button"
+- button "5" [ref_3014] type="button"
+- button "6" [ref_3015] type="button"
+- button "חיסור" [ref_3016] type="button"
+- button "1" [ref_3017] type="button"
+- button "2" [ref_3018] type="button"
+- button "3" [ref_3019] type="button"
+- button "חיבור" [ref_3020] type="button"
+- button "0" [ref_3021] type="button"
+- button "נקודה עשרונית" [ref_3022] type="button"
+- button "מחיקת תו" [ref_3023] type="button"
+- button "שווה" [ref_3024] type="button"
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[browser_batch] actions[3] (computer:left_click) failed: left_click with `coordinate` requires a prior computer{action:"screenshot"} (no screenshot dimensions cached)
+Screenshot size: 540x960
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes). Clicks and zoom regions take positions in 540x960, not in the viewport's size.
+[image]
+[Image: source: C:\Users\USER\.claude\projects\[private-project-log-folder]\42ba639d-0923-406c-900d-41744743f54a\tool-results\mcp-Claude_Browser-blob-1797258079811-ma4fk6.jpg]
+[browser_batch] Stopped before actions[3] (computer:left_click) could finish: it failed, and may have partly taken effect. The 6 actions after it were not run. Earlier actions did run, so do not repeat them. The last picture shows the tab now, so check it before you go on.
+
+--- tool call: mcp__Claude_Browser__browser_batch ---
+actions:
+[
+  {
+    "name": "computer",
+    "input": {
+      "action": "screenshot",
+      "scale": 0.3
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "left_click",
+      "coordinate": [
+        103,
+        701
+      ],
+      "action_summary": "Clicks the 1 key"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "left_click",
+      "coordinate": [
+        436,
+        701
+      ],
+      "action_summary": "Clicks the plus key"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "left_click",
+      "coordinate": [
+        214,
+        701
+      ],
+      "action_summary": "Clicks the 2 key"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "key",
+      "text": "Enter",
+      "action_summary": "Calculates the sum"
+    }
+  },
+  {
+    "name": "javascript_tool",
+    "input": {
+      "action": "javascript_exec",
+      "text": "JSON.stringify([...document.querySelectorAll('.display-expression, output')].map(e=>e.textContent))"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "key",
+      "text": "Escape 2 ( 3 + 4 ) * ( - 1 . 5 ) =",
+      "action_summary": "Calculates an expression with parentheses"
+    }
+  },
+  {
+    "name": "computer",
+    "input": {
+      "action": "screenshot"
+    }
+  },
+  {
+    "name": "read_console_messages",
+    "input": {}
+  }
+]
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+PYTHONIOENCODING=utf-8 python - <<'E'
+import json,os
+f=os.path.expanduser('~/.claude/projects/[private-project-log-folder]/42ba639d-0923-406c-900d-41744743f54a.jsonl')
+L=[json.loads(l) for l in open(f,encoding='utf-8')]
+for i in (128,165): 
+    a=L[i]['attachment']; print({k:(v if k!='prompt' else str(v)[:40]) for k,v in a.items()}, L[i].get('origin'))
+print(json.dumps(L[46],ensure_ascii=False)[:700]); print(L[5].keys())
+print(json.dumps(L[74]['message']['content'],ensure_ascii=False)[:200])
+E
+description:
+Inspect how queued messages and tool results are stored in the log
+
+--- tool call: mcp__ccd_turn__update_plan ---
+advance:
+true
+
+--- tool output ---
+[computer:screenshot] Screenshot size: 162x288 0.3-scale view; coordinate frame: 540x960.
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes). Clicks and zoom regions take positions in 540x960, not in the viewport's size.
+[image]
+[Image: source: C:\Users\USER\.claude\projects\[private-project-log-folder]\42ba639d-0923-406c-900d-41744743f54a\tool-results\mcp-Claude_Browser-blob-1797258098755-iiejn0.jpg]
+[computer:left_click] left_click at (103, 701)
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:left_click] left_click at (436, 701)
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:left_click] left_click at (214, 701)
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:key] pressed Enter x1
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[javascript_tool:javascript_exec] "[\"1 + 2 =\",\"3\"]"
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:key] pressed Escape 2 ( 3 + 4 ) * ( - 1 . 5 ) = x1
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+- Viewport: emulating 360x640 (you set this; reset it with preset "desktop" when you finish testing; the app also clears it when your turn ends or the pane's width changes)
+[computer:screenshot] Screenshot size: 540x960
+
+[... 16 more lines omitted]
+
+--- tool output ---
+{'type': 'queued_command', 'prompt': 'מה שחסר לי כאן הוא אופציה לסוגריים - זה ', 'source_uuid': '6bf5157e-9ade-4e4a-bd0c-908be6c73029', 'delivery_id': 'f7343252-39e9-4750-b381-6861926a14b0', 'commandMode': 'prompt', 'origin': {'kind': 'human'}, 'timestamp': '2026-12-14T14:10:52.756Z', 'humanTurn': True} None
+{'type': 'queued_command', 'prompt': '<task-notification>\n<task-id>bqn045acu</', 'source_uuid': '9779a699-817c-4057-a892-823d14290965', 'delivery_id': '60400cd0-8025-40e5-b596-43cbf97f6f4d', 'commandMode': 'task-notification', 'origin': {'kind': 'task-notification', 'producer': 'session-task'}, 'rowSource': 'recorded', 'runId': '0mxncosrg-23eeeec4', 'timestamp': '2026-12-14T14:12:21.880Z'} None
+{"parentUuid": "de4fe51c-5083-4232-8364-ce39260281a0", "isSidechain": false, "promptId": "952e327c-e315-43ac-a7a9-138b9320cde0", "type": "user", "message": {"role": "user", "content": [{"tool_use_id": "toolu_01JSQ9mfE5wsA38uggdepmUs", "type": "tool_result", "content": [{"type": "text", "text": "Plan shown (2 steps)."}]}]}, "uuid": "a6b036a0-fbc7-4288-922a-7cfe2c8ab352", "timestamp": "2026-12-14T14:08:13.348Z", "toolUseResult": [{"type": "text", "text": "Plan shown (2 steps)."}], "sourceToolAssistantUUID": "de4fe51c-5083-4232-8364-ce39260281a0", "toolResultScreened": false, "permissionDecision": {"decision": "accept", "source": "config", "reasonType": "rule", "ruleSource": "cliArg"}, "userTyp
+dict_keys(['parentUuid', 'isSidechain', 'promptId', 'type', 'message', 'uuid', 'timestamp', 'permissionMode', 'origin', 'promptSource', 'sentAtMs', 'turnOrigin', 'turnPromptId', 'turnPosition', 'clientPlatform', 'turnAttributionKey', 'userType', 'entrypoint', 'cwd', 'sessionId', 'version', 'gitBranch', 'dataFlowOn'])
+[{"type": "tool_use", "id": "toolu_01LDDunuBzJMzEoMu5keAptn", "name": "mcp__Claude_Browser__browser_batch", "input": {"actions": [{"name": "get_page_text", "input": {}}, {"name": "read_page", "input":
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+--- tool output ---
+Plan updated: step 5 of 6 is in progress. App actions available now: create_pr.
+
+--- tool call: Write ---
+file_path:
+C:\Users\USER\AppData\Local\Temp\claude\s\108220528482\scratchpad\redactions.json
+content:
+[
+  ["[private-project-log-folder]", "[private-project-log-folder]"],
+  ["[private-project]", "[private-project]"],
+  ["[פרויקט פרטי]", "[פרויקט פרטי]"],
+  ["[private project]", "[private project]"],
+  ["[email]", "[email]"]
+]
+
+
+--- tool output ---
+File created successfully at: C:\Users\USER\AppData\Local\Temp\claude\s\108220528482\scratchpad\redactions.json (file state is current in your context — no need to Read it back)
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator && mkdir -p scripts docs/images
+cp "/c/Users/USER/.claude/projects/[private-project-log-folder]/42ba639d-0923-406c-900d-41744743f54a/tool-results/mcp-Claude_Browser-blob-1797258098755-vm59k5.jpg" docs/images/calculator.jpg
+cat > scripts/renderTranscript.test.js <<'E'
+import { renderTranscript } from './renderTranscript.js';
+
+const timestamp = '2026-12-14T14:08:09.123Z';
+const human = { type: 'user', timestamp, origin: { kind: 'human' }, message: { content: 'Build a calculator' } };
+const assistant = (block) => ({ type: 'assistant', timestamp, message: { content: [block] } });
+const toolResult = (content) => ({ type: 'user', timestamp, message: { content: [{ type: 'tool_result', content }] } });
+const render = (...entries) => renderTranscript(entries, { redactions: [], maxOutputLines: 3 });
+
+describe('renderTranscript', () => {
+  it('shows the prompts and the replies, in order', () => {
+    expect(render(human, assistant({ type: 'text', text: 'Which kind?' }))).toBe(
+      '=== USER · 14:08:09 UTC ===\nBuild a calculator\n\n=== CLAUDE · 14:08:09 UTC ===\nWhich kind?\n',
+    );
+  });
+
+  it('shows a prompt sent while the model was working', () => {
+    const attachment = { type: 'queued_command', origin: { kind: 'human' }, prompt: 'Add parentheses', timestamp };
+    expect(render({ type: 'attachment', attachment })).toContain(
+      '=== USER (sent while Claude was working) · 14:08:09 UTC ===\nAdd parentheses',
+    );
+  });
+
+  it('shows what each tool was asked, with its text as written', () => {
+    const text = render(assistant({ type: 'tool_use', name: 'Bash', input: { command: 'npm test\nnpm run lint' } }));
+    expect(text).toContain('--- tool call: Bash ---\ncommand:\nnpm test\nnpm run lint');
+  });
+
+  it('shows a tool input that is not text as JSON', () => {
+    expect(render(assistant({ type: 'tool_use', name: 'Plan', input: { done: [1] } }))).toContain('done:\n[\n  1\n]');
+  });
+
+  it('shortens a long tool output, and says so', () => {
+    expect(render(toolResult('1\n2\n3\n4\n5'))).toContain('1\n2\n3\n[... 2 more lines omitted]');
+  });
+
+  it('marks an image in a tool output', () => {
+    expect(render(toolResult([{ type: 'text', text: 'ok' }, { type: 'image' }]))).toContain('ok\n[image]');
+  });
+
+  it('leaves out instructions, notices and internal entries', () => {
+    const notice = { type: 'queued_command', origin: { kind: 'task-notification' }, prompt: 'done', timestamp };
+    const entries = [
+      { type: 'user', isMeta: true, timestamp, message: { content: [{ type: 'text', text: 'skill text' }] } },
+      { type: 'attachment', attachment: notice },
+      { type: 'attachment', attachment: { type: 'instructions' } },
+      assistant({ type: 'thinking', thinking: '' }),
+      { type: 'api-request' },
+    ];
+    expect(render(...entries)).toBe('');
+  });
+
+  it('applies the redactions everywhere', () => {
+    const options = { redactions: [['calculator', '[x]']], maxOutputLines: 3 };
+    expect(renderTranscript([human, toolResult('calculator')], options)).not.toContain('calculator');
+  });
+});
+E
+npx vitest run scripts 2>&1 | grep -E "Error:|Tests|Files"
+cat > scripts/renderTranscript.js <<'E'
+/**
+ * A Claude Code session log as readable text: the prompts, the replies, the tool calls and their outputs.
+ * Claude Code's own instructions and internal entries are left out.
+ */
+export function renderTranscript(entries, { redactions, maxOutputLines }) {
+  const sections = entries.flatMap((entry) => renderEntry(entry, maxOutputLines));
+  const text = sections.map((section) => `${section}\n`).join('\n');
+  return redactions.reduce((redacted, [from, to]) => redacted.replaceAll(from, to), text);
+}
+
+function renderEntry(entry, maxOutputLines) {
+  if (entry.type === 'attachment') return renderQueuedPrompt(entry.attachment);
+  if (entry.type === 'assistant') return entry.message.content.flatMap((block) => renderReply(block, entry.timestamp));
+  if (entry.type !== 'user' || entry.isMeta) return [];
+  if (entry.origin?.kind === 'human') return [`${heading('USER', entry.timestamp)}\n${textOf(entry.message.content)}`];
+  return entry.message.content
+    .filter(({ type }) => type === 'tool_result')
+    .map(({ content }) => `--- tool output ---\n${shorten(textOf(content), maxOutputLines)}`);
+}
+
+function renderQueuedPrompt({ type, origin, prompt, timestamp }) {
+  if (type !== 'queued_command' || origin?.kind !== 'human') return [];
+  return [`${heading('USER (sent while Claude was working)', timestamp)}\n${textOf(prompt)}`];
+}
+
+function renderReply(block, timestamp) {
+  if (block.type === 'text') return [`${heading('CLAUDE', timestamp)}\n${block.text}`];
+  if (block.type !== 'tool_use') return [];
+  const input = Object.entries(block.input).map(([name, value]) => `${name}:\n${inputText(value)}`);
+  return [[`--- tool call: ${block.name} ---`, ...input].join('\n')];
+}
+
+const heading = (speaker, timestamp) => `=== ${speaker} · ${timestamp.slice(11, 19)} UTC ===`;
+
+const inputText = (value) => (typeof value === 'string' ? value : JSON.stringify(value, null, 2));
+
+function textOf(content) {
+  if (typeof content === 'string') return content;
+  return (content ?? []).map((block) => (block.type === 'text' ? block.text : `[${block.type}]`)).join('\n');
+}
+
+function shorten(text, maxLines) {
+  const lines = text.split('\n');
+  if (lines.length <= maxLines) return text;
+  return [...lines.slice(0, maxLines), `[... ${lines.length - maxLines} more lines omitted]`].join('\n');
+}
+E
+cat > scripts/build-transcript.js <<'E'
+// Usage: node scripts/build-transcript.js <session.jsonl> <redactions.json> <output.txt>
+// The redactions are [from, to] pairs. They name private things, so their file stays out of the repository.
+import { readFileSync, writeFileSync } from 'node:fs';
+import process from 'node:process';
+import { renderTranscript } from './renderTranscript.js';
+
+const MAX_OUTPUT_LINES = 60;
+const HEADER = `TRANSCRIPT: Hebrew calculator, built with Claude Code (model: Claude Opus 5.5)
+
+Generated from the session log by scripts/build-transcript.js; not edited by hand.
+- The conversation is kept in its original language, Hebrew, exactly as it was written.
+- Included: every prompt, every reply of the model, every tool call, and the tool outputs.
+- Tool outputs are cut after ${MAX_OUTPUT_LINES} lines; each cut is marked.
+- Left out: Claude Code's own system instructions and the text of the skills it loaded.
+- The session was opened in the folder of another, private project: its name is replaced by
+  a placeholder in square brackets, and its instructions are left out.
+- The log ends when this file was generated, so the last delivery steps come after it.
+
+`;
+
+const [logPath, redactionsPath, outputPath] = process.argv.slice(2);
+if (!outputPath) throw new Error('Usage: node scripts/build-transcript.js <session.jsonl> <redactions.json> <output.txt>');
+
+const entries = readFileSync(logPath, 'utf8')
+  .split('\n')
+  .filter(Boolean)
+  .map((line) => JSON.parse(line));
+const redactions = JSON.parse(readFileSync(redactionsPath, 'utf8'));
+writeFileSync(outputPath, HEADER + renderTranscript(entries, { redactions, maxOutputLines: MAX_OUTPUT_LINES }));
+E
+npx vitest run scripts 2>&1 | grep -vE "^$" | tail -30
+cat > docs/DECISIONS.md <<'E'
+# Decisions
+
+Who decided each point, and why. "Alex" is the developer who directed the work; "Claude" is the AI tool. Claude's calls were open to Alex's correction.
+
+| # | Point | Decision | Who | Why |
+| --- | --- | --- | --- | --- |
+| D1 | Platform and language | A web application in TypeScript, React and Vite, run locally in the browser | Claude proposed, Alex confirmed | Runs on any system; a packaged Windows application would pass the 5MB limit |
+| D2 | Parentheses | Added | Alex, after the first design | A simple calculator is expected to have them |
+| D3 | Order of operations | The usual one (`2 + 3 × 4 = 14`), instead of the first design's key-by-key calculation (`20`) | Claude, told to Alex | Follows from D2: parentheses only make sense in a whole expression |
+| D4 | Branches | `dev` for development, `main` for tested releases | Alex | Keeps `main` always working |
+| D5 | Numbers | `decimal.js`, 34 digits inside and 12 on the display | Claude | JavaScript's own numbers give `0.1 + 0.2 = 0.30000000000000004`; the hidden digits let `1 ÷ 3 × 3` show `1` |
+| D6 | Invalid input | A key that cannot come next is ignored | Claude | There is no "syntax error" to explain to the user |
+| D7 | Implied multiplication | `2(3 + 4)` gets a visible `×` | Claude | The user sees exactly what will be calculated |
+| D8 | Negative numbers | `−` at the start or after `(` | Claude | Needs no extra `±` key |
+| D9 | Mouse, then Enter | A click does not move the focus to the key | Claude | Otherwise Enter would press the clicked digit again instead of calculating |
+| D10 | Languages | Code and documents in English, interface in Hebrew, transcript in its original Hebrew | Alex; the transcript: Claude, told to Alex | A translated transcript would not be a faithful one |
+| D11 | Questionnaire | In the ZIP only, never in the public repository | Claude, told to Alex | It holds personal details |
+| D12 | Hosting and data | None: no cloud, server or database | Alex | Not needed for the task |
+E
+cat > README.md <<'E'
+# Hebrew calculator
+
+A calculator for the four basic arithmetic operations, with parentheses and a Hebrew interface. It runs locally in the browser: no server, no cloud, no database.
+
+It was built entirely with an AI tool, Claude Code, as the entrance exam of an AI course for experienced developers. [How AI was used](#how-ai-was-used) describes the process, and [TRANSCRIPT.txt](TRANSCRIPT.txt) is the full record.
+
+<img src="docs/images/calculator.jpg" alt="The calculator, showing 2 × (3 + 4) × (−1.5) = −21" width="270">
+
+## Run it
+
+You need [Node.js](https://nodejs.org) 22.12 or later.
+
+```
+npm install
+npm run dev
+```
+
+Then open the address it prints, usually http://localhost:5173.
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Runs the application for development |
+| `npm test` | Runs all the tests |
+| `npm run coverage` | Runs the tests, and fails below 100% coverage |
+| `npm run lint` | ESLint and the TypeScript type check |
+| `npm run build`, then `npm run preview` | Builds the production version and serves it locally |
+
+## Use it
+
+Click the keys, or type:
+
+| Key | Action |
+| --- | --- |
+| `0`–`9`, `.` | Type a number |
+| `+` `-` `*` `/` | Add, subtract, multiply, divide |
+| `(` `)` | Parentheses |
+| `Enter` or `=` | Calculate |
+| `Backspace` | Delete the last character |
+| `Esc` or `Delete` | Clear |
+
+- The usual order of operations applies: `2 + 3 × 4 = 14`, and `(2 + 3) × 4 = 20`.
+- Decimals are exact: `0.1 + 0.2 = 0.3`.
+- A minus at the start or after `(` makes a number negative: `5 × (−3)`.
+- Dividing by zero shows a message in Hebrew.
+
+The full behavior is in [docs/DESIGN.md](docs/DESIGN.md).
+
+## How it is built
+
+TypeScript, React and Vite, with `decimal.js` for exact decimals. Tests use Vitest and Testing Library.
+
+```
+src/
+  domain/    The calculation. Pure code that knows nothing of React or the browser.
+    arithmetic.ts       one operation on two numbers
+    evaluate.ts         the value of an expression: parentheses and order of operations
+    editExpression.ts   what each key does to the expression, and what may follow what
+    calculator.ts       the state: typing, result or error
+    formatNumber.ts     a number as display text
+  ui/        The interface: display, keypad, keyboard.
+  strings/   All the Hebrew text.
+scripts/     Builds TRANSCRIPT.txt from the AI tool's session log.
+docs/        Design, plan and decisions.
+```
+
+The code follows the SOLID principles, single responsibility first. Each file has one reason to change, and the interface depends on the calculation, never the other way round. An ESLint rule enforces that.
+
+## Tests
+
+The tests were written before the code they test, and cover 100% of `src/` except the entry file `main.tsx`.
+
+- **The calculation:** the four operations, order of operations, nested and unclosed parentheses, negative numbers, exact decimals, division by zero, overflow.
+- **The typing rules:** every key in every position that matters, corrections, limits.
+- **The interface:** the real application, used by mouse and by keyboard, in Hebrew.
+
+## How AI was used
+
+**Tool:** Claude Code, with the Claude Opus 5.5 model. It wrote all the code, tests and documents. Alex Veksler set the requirements, chose between proposals and changed the design along the way.
+
+**Skills loaded** (reusable instructions for the agent): *Superpowers*, for designing before coding, planning, test-first development and verification; and *SOLID principles*, for the structure of the code.
+
+**The steps:**
+
+1. Claude read the exam page, summarized the task, and proposed three approaches and a design. No code was written before Alex approved it.
+2. The design and the plan were written and committed.
+3. Each part was built test first: the tests were run and failed, the code was written, and they passed.
+4. The result was checked in a real browser, at desktop and phone widths, in light and dark.
+
+**What changed on feedback:**
+
+| Feedback | Change |
+| --- | --- |
+| Alex: parentheses are missing | The calculator was redesigned around whole expressions, and the order of operations changed with it |
+| Alex: keep separate `dev` and `main` branches | Development moved to `dev`; `main` receives only tested releases |
+| Alex: which language, and browser or Windows application? | Work stopped until he chose the browser |
+| Browser check: a long expression was cut mid-line | The display's height was fixed, which the automated tests could not have caught |
+
+The reasons behind each choice, and who made it, are in [docs/DECISIONS.md](docs/DECISIONS.md).
+E
+sed -i 's/- \[ \]/- [x]/' docs/PLAN.md
+npm run lint 2>&1 | tail -8; npm run coverage 2>&1 | grep -E "Tests|Files|Stat|Branch|Lines"
+git status --short
+description:
+Write the transcript generator test first, then README and decisions, and run all checks
+timeout:
+180000
+
+--- tool output ---
+Error: Failed to resolve import "./renderTranscript.js" from "scripts/renderTranscript.test.js". Does the file exist?
+ Test Files  1 failed (1)
+      Tests  no tests
+ RUN  v5.1.2 C:/Users/USER/Documents/dev/hebrew-calculator
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  16:22:40
+   Duration  1.79s (environment 83%, setup 11%, transform 3%, import 2%, worker 1%)
+  37:5  error  'expect' is not defined    no-undef
+  40:3  error  'it' is not defined        no-undef
+  49:5  error  'expect' is not defined    no-undef
+  52:3  error  'it' is not defined        no-undef
+  54:5  error  'expect' is not defined    no-undef
+
+✖ 17 problems (17 errors, 0 warnings)
+
+ Test Files  6 passed (6)
+      Tests  128 passed (128)
+Statements   : 100% ( 150/150 )
+Branches     : 100% ( 116/116 )
+Lines        : 100% ( 125/125 )
+ M docs/PLAN.md
+?? README.md
+?? docs/DECISIONS.md
+?? docs/images/
+?? scripts/
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+sed -i "1i import { describe, expect, it } from 'vitest';" scripts/renderTranscript.test.js
+npm run lint 2>&1 | tail -8 && npx vitest run scripts 2>&1 | grep Tests
+L="$HOME/.claude/projects/[private-project-log-folder]/42ba639d-0923-406c-900d-41744743f54a.jsonl"
+R="C:/Users/USER/AppData/Local/Temp/claude/s/108220528482/scratchpad/redactions.json"
+node scripts/build-transcript.js "$L" "$R" TRANSCRIPT.txt
+wc -c -l TRANSCRIPT.txt; grep -c "^=== USER" TRANSCRIPT.txt; grep -A2 "^=== USER" TRANSCRIPT.txt
+echo "--- privacy"; grep -niE "[private]|[פרטי]|vekslera@|gho_|ghp_|sk-ant|CLAUDE\.md|MEMORY|[private]|[private]" TRANSCRIPT.txt | cut -c1-220
+description:
+Fix the lint errors, generate the transcript and scan it for private details
+
+--- tool output ---
+> hebrew-calculator@1.0.0 lint
+> eslint . && tsc --noEmit
+
+      Tests  8 passed (8)
+  2939 117730 TRANSCRIPT.txt
+6
+=== USER · 14:08:09 UTC ===
+עיין בבקשה בעמוד האינטרנט:
+https://ai-course-premium-exam.vercel.app/
+--
+=== USER · 14:09:51 UTC ===
+כן, לבנות
+
+--
+=== USER (sent while Claude was working) · 14:10:52 UTC ===
+מה שחסר לי כאן הוא אופציה לסוגריים - זה אמור להיות כלול במחשבון פשוט.
+
+--
+=== USER (sent while Claude was working) · 14:11:49 UTC ===
+אמנם מדובר במשימה קצרה, אבל אני עדיין ממליץ על תחזוקה מקבילה של ענף DEV לפיתוח ו-MAIN לפרודקשן.
+
+--
+=== USER (sent while Claude was working) · 14:12:51 UTC ===
+אנא עדכן אותי, לפני הכל, בבחירת השפה וכן באופן הפעלת האפליקציה: האם בדפדפן או כאפליקציית WINDOWS?
+
+--
+=== USER · 14:18:05 UTC ===
+כן, בדפדפן
+
+--- privacy
+301:mkdir -p /c/Users/USER/Documents/dev/hebrew-calculator && cd /c/Users/USER/Documents/dev/hebrew-calculator && git init -q -b main && git config user.name "Alex Veksler" && git config user.email "15788329+vekslera@use
+333:No cloud hosting, no server, no database, no scientific functions, no memory keys, no history, no operator precedence.
+2937:echo "--- privacy"; grep -niE "[private]|[פרטי]|vekslera@|gho_|ghp_|sk-ant|CLAUDE\.md|MEMORY|[private]|[private]" TRANSCRIPT.txt | cut -c1-220
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+--- tool call: Write ---
+file_path:
+C:\Users\USER\AppData\Local\Temp\claude\s\108220528482\scratchpad\redactions.json
+content:
+[
+  ["[private-project-log-folder]", "[private-project-log-folder]"],
+  ["[private-project]", "[private-project]"],
+  ["[פרויקט פרטי]", "[פרויקט פרטי]"],
+  ["[private project]", "[private project]"],
+  ["[email]", "[email]"],
+  ["[private]", "[private]"],
+  ["[private]", "[private]"],
+  ["[פרטי]", "[פרטי]"],
+  ["[private]", "[private]"],
+  ["[private]", "[private]"]
+]
+
+
+--- tool output ---
+The file C:\Users\USER\AppData\Local\Temp\claude\s\108220528482\scratchpad\redactions.json has been updated successfully. (file state is current in your context — no need to Read it back)
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+T="
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git add scripts && git commit -qm "Transcript generator: the session log as readable text, with redactions$T"
+git add README.md docs && git commit -qm "README, decisions and the finished plan$T"
+S="/c/Users/USER/AppData/Local/Temp/claude/s/108220528482/scratchpad/clone"
+git clone -q . "$S" && cd "$S" && npm ci 2>&1 | tail -3 && npm run lint 2>&1 | tail -2 && npm run coverage 2>&1 | grep -E "Tests|Lines|Branches" && npm run build 2>&1 | tail -1
+(npx vite --port 4318 --strictPort > dev.log 2>&1 & P=$!; sleep 4; curl -s localhost:4318/ | grep -o "<title>.*</title>"; kill $P)
+description:
+Commit, then check a fresh clone by following the README: install, lint, test, build, run
+timeout:
+300000
+
+--- tool call: mcp__ccd_turn__update_plan ---
+advance:
+true
+
+--- tool output ---
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> eslint . && tsc --noEmit
+
+      Tests  128 passed (128)
+Branches     : 100% ( 116/116 )
+Lines        : 100% ( 125/125 )
+[32m✓ built in 283ms[39m
+<title>מחשבון</title>
+Shell cwd was reset to C:\Users\USER\Documents\dev\[private-project]
+
+--- tool output ---
+Plan updated: step 6 of 6 is in progress. App actions available now: create_pr.
+
+=== CLAUDE · 14:24:47 UTC ===
+עותק נקי מותקן, עובר את כל הבדיקות ורץ. עכשיו התמליל הסופי, המיזוג ל-`main`, ההעלאה לריפו הציבורי והאריזה.
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+T="
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+node scripts/build-transcript.js "$HOME/.claude/projects/[private-project-log-folder]/42ba639d-0923-406c-900d-41744743f54a.jsonl" "C:/Users/USER/AppData/Local/Temp/claude/s/108220528482/scratchpad/redactions.json" TRANSCRIPT.txt
+if grep -niE "[private]|[פרטי]|[email]|gho_[A-Za-z0-9]|ghp_[A-Za-z0-9]" TRANSCRIPT.txt; then echo LEAK; exit 1; fi
+git add TRANSCRIPT.txt && git commit -qm "Transcript of the work with the AI tool$T"
+git grep -niE "[private]|[פרטי]|[email]" $(git rev-list --all) | head
+git log --all --format='%ae %ce' | sort -u
+git switch -q main && git merge -q --no-ff dev -m "Release 1.0.0: a Hebrew calculator with parentheses$T" && git tag -a v1.0.0 -m "Release 1.0.0"
+gh repo create hebrew-calculator --public --source . --remote origin --description "A four-operation calculator with parentheses and a Hebrew interface, built with AI" && git push -q -u origin main dev v1.0.0
+mkdir -p release && git archive --format=zip --prefix=hebrew-calculator/ -o release/hebrew-calculator.zip main
+git switch -q dev; ls -l release; unzip -l release/hebrew-calculator.zip | tail -50
+gh repo view --json url,visibility,defaultBranchRef; git ls-remote origin; git status -sb | head -3; git log --oneline --graph --all
+description:
+Generate the final transcript, merge to main, publish the public repository and build the ZIP
+
+--- tool call: mcp__Claude_Browser__resize_window ---
+preset:
+desktop
+
+--- tool call: ToolSearch ---
+query:
+select:TaskStop
+
+--- tool output ---
+Exit code 1
+3044:if grep -niE "[private]|[פרטי]|[email]|gho_[A-Za-z0-9]|ghp_[A-Za-z0-9]" TRANSCRIPT.txt; then echo LEAK; exit 1; fi
+3046:git grep -niE "[private]|[פרטי]|[email]" $(git rev-list --all) | head
+LEAK
+
+--- tool output ---
+Viewport emulation cleared; the tab is back to the pane's responsive size (desktop).
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "מחשבון" ("http://localhost:4317/")
+
+--- tool output ---
+[tool_reference]
+
+--- tool call: Bash ---
+command:
+cd /c/Users/USER/Documents/dev/hebrew-calculator
+T="
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+SP="C:/Users/USER/AppData/Local/Temp/claude/s/108220528482/scratchpad"
+sed -i 's|^  \["[private]", |  ["[email]", "[email]"],\n&|' "$SP/redactions.json"
+node scripts/build-transcript.js "$HOME/.claude/projects/[private-project-log-folder]/42ba639d-0923-406c-900d-41744743f54a.jsonl" "$SP/redactions.json" TRANSCRIPT.txt
+if grep -niE "[private]|[פרטי]|[email]|gho_[A-Za-z0-9]|ghp_[A-Za-z0-9]" TRANSCRIPT.txt; then echo LEAK; exit 1; fi
+git add TRANSCRIPT.txt && git commit -qm "Transcript of the work with the AI tool$T"
+if git grep -niE "[private]|[פרטי]|[email]" $(git rev-list --all); then echo LEAK; exit 1; fi
+git log --all --format='%ae %ce' | sort -u
+set -e
+git switch -q main; git merge -q --no-ff dev -m "Release 1.0.0: a Hebrew calculator with parentheses$T"; git tag -a v1.0.0 -m "Release 1.0.0"
+gh repo create hebrew-calculator --public --source . --remote origin --description "A four-operation calculator with parentheses and a Hebrew interface, built with AI"
+git push -q -u origin main dev v1.0.0
+mkdir -p release; git archive --format=zip --prefix=hebrew-calculator/ -o release/hebrew-calculator.zip main
+git switch -q dev; ls -l release; unzip -l release/hebrew-calculator.zip | tail -45
+gh repo view --json url,visibility,defaultBranchRef; git ls-remote origin; git status -sb | head -3; git log --oneline --graph --all
+description:
+Redact the last match, rescan, merge to main, publish the public repository and build the ZIP
+
+--- tool call: TaskStop ---
+task_id:
+bjco5b8k8
