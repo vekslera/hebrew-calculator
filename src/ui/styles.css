@@ -63,11 +63,11 @@ h1 {
   color: var(--text-soft);
 }
 
-/* The reversed column keeps a long expression scrolled to its end. */
+/* The reversed column keeps a long expression scrolled to its end. The height is two whole lines. */
 .display-scroll {
   display: flex;
   flex-direction: column-reverse;
-  block-size: 5.5rem;
+  block-size: 5rem;
   overflow-y: auto;
 }
 
